@@ -43,8 +43,7 @@ model and threshold were locked (`artifacts/main/final_holdout/LOCK.json`).
 | `eva/` | `features.py` (encoder, memory bank, 20 features), `run.py` (extract and evaluate), `reason_v3.py` and `reason_v4.py` (language-model explanations and the number check), `faithfulness_v2.py`, `synthetic.py` |
 | `experiments/` | One script per reported experiment. Each writes under `artifacts/main/`; its log is in `logs/` under the same name |
 | `demo/` | Streamlit demo, its README, and `video/` (the demo video and the script that records it) |
-| `semantic_dashboard/` | Streamlit tool for blind human rating of explanations |
-| `precomputed/`, `README_REV3.md` | Rev3 supplementary analyses and how to run them |
+| `precomputed/` | Tables from the Rev3 supplementary analyses (`experiments/rev3_analysis.py`: numeric, stats, duplicates, lco, masks) |
 | `tests/` | Unit tests |
 | `artifacts/` | Outputs of the experiments. Only the small result tables are in git (`artifacts/main/final_holdout/` CSV, JSON and figures, plus `features.csv`, `detector_config.json`, `extraction.json`). Model files, feature maps and the other runs are not; rerun the scripts to regenerate them |
 | `datasets/` | MVTec AD images. Not included (see Setup) |
