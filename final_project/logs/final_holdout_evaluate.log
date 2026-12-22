@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<conda-env>/lib/python3.8/site-packages/PIL/Image.py", line 3437, in open
+    fp.seek(0)
+AttributeError: 'function' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "experiments/final_holdout_evaluation.py", line 196, in <module>
+    if __name__=='__main__': main()
+  File "experiments/final_holdout_evaluation.py", line 195, in main
+    else: evaluate(root,out)
+  File "experiments/final_holdout_evaluation.py", line 189, in evaluate
+    localization(root,out,d); failure_fig(root,out,d,cols,pred.EVA_AD.to_numpy(),float(ts.loc['EVA_AD','threshold']),joblib.load(out/'EVA_AD.joblib'))
+  File "experiments/final_holdout_evaluation.py", line 152, in failure_fig
+    ax=axs[i]; im=np.asarray(Image.open(r.path).convert('RGB').resize((224,224))); ref=np.asarray(Image.open(r.reference).convert('RGB').resize((224,224))); h=heat_for(root,r); m=mask_for(r); norm=(h-h.min())/max(float(h.max()-h.min()),1e-8)
+  File "experiments/final_holdout_evaluation.py", line 111, in mask_for
+    m=np.asarray(Image.open(r.mask).convert('L').resize((224,224),Image.NEAREST))>0; require(m.any(),'Empty anomaly mask'); return m
+  File "<conda-env>/lib/python3.8/site-packages/PIL/Image.py", line 3439, in open
+    fp = io.BytesIO(fp.read())
+AttributeError: 'function' object has no attribute 'read'

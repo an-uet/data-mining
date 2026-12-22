@@ -1,0 +1,42 @@
+Exploratory ranking:
+ method
+relative_0.7_all         0.363318
+relative_0.7_largest     0.346788
+relative_0.8_all         0.345703
+relative_0.6_largest     0.341310
+relative_0.7_peak        0.333761
+relative_0.6_peak        0.327629
+relative_0.6_all         0.314949
+percentile_97_all        0.305509
+relative_0.5_largest     0.296319
+percentile_95_all        0.294615
+relative_0.5_peak        0.289372
+relative_0.8_largest     0.288286
+relative_0.8_peak        0.277470
+percentile_95_largest    0.269216
+percentile_90_largest    0.259901
+percentile_90_peak       0.254735
+percentile_97_largest    0.252457
+percentile_95_peak       0.251554
+relative_0.5_all         0.248569
+percentile_99_all        0.244975
+relative_0.4_largest     0.242332
+percentile_90_all        0.241696
+relative_0.4_peak        0.236001
+percentile_97_peak       0.233973
+L0_fixed56               0.209487
+peak_80                  0.207266
+peak_40                  0.198147
+peak_112                 0.196904
+relative_0.4_all         0.189957
+percentile_99_largest    0.178670
+percentile_99_peak       0.170628
+peak_24                  0.151502
+
+Cross-fitted comparison:
+                    iou   success
+method                          
+L0            0.209487  0.074482
+cross_fitted  0.363318  0.372288
+
+Choices: [{'fold': 0, 'method': 'relative_0.7_all', 'selection_macro_iou': 0.36446669777671215}, {'fold': 1, 'method': 'relative_0.7_all', 'selection_macro_iou': 0.3630544900810376}, {'fold': 2, 'method': 'relative_0.7_all', 'selection_macro_iou': 0.3636690722734912}, {'fold': 3, 'method': 'relative_0.7_all', 'selection_macro_iou': 0.3660129500175033}, {'fold': 4, 'method': 'relative_0.7_all', 'selection_macro_iou': 0.3594403701521505}]

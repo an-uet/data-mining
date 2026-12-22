@@ -1,0 +1,19 @@
+{
+  "classifier": "XGBoost",
+  "n_features": 20,
+  "n_estimators": 100,
+  "max_depth": 3,
+  "learning_rate": 0.1,
+  "reg_lambda": 1,
+  "random_state": 42,
+  "threshold": 0.5840139389038086,
+  "threshold_selection": "Maximum threshold with OOF recall >= 0.95",
+  "roi_method": "relative_0.7_all",
+  "excluded_categories": [
+    "bottle",
+    "carpet",
+    "hazelnut"
+  ],
+  "selection_partition": "development",
+  "holdout_evaluated": false
+}

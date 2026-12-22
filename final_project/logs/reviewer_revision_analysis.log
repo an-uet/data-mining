@@ -1,0 +1,83 @@
+PROTOCOL CHECK PASS
+
+E28: MI TOP-K SENSITIVITY
+{'k': 2, 'AP': 0.9715492198969241, 'AUROC': 0.9291136277061773, 'cv_AP_mean': 0.9726229123290316, 'cv_AP_sd': 0.005154920923260135, 'cv_AUROC_mean': 0.9310440933780013, 'cv_AUROC_sd': 0.010344190350572574}
+{'k': 4, 'AP': 0.9787233444743717, 'AUROC': 0.9463446765284743, 'cv_AP_mean': 0.9794375896163343, 'cv_AP_sd': 0.0074059757189493345, 'cv_AUROC_mean': 0.9475873243424952, 'cv_AUROC_sd': 0.01876417434688495}
+{'k': 6, 'AP': 0.9823526332666863, 'AUROC': 0.9552746651006285, 'cv_AP_mean': 0.9829112617458577, 'cv_AP_sd': 0.00553126368529412, 'cv_AUROC_mean': 0.9559379742637955, 'cv_AUROC_sd': 0.014750464879836734}
+{'k': 8, 'AP': 0.9825176184661532, 'AUROC': 0.9564432416989397, 'cv_AP_mean': 0.983449519910206, 'cv_AP_sd': 0.004349579023263777, 'cv_AUROC_mean': 0.957927051975977, 'cv_AUROC_sd': 0.011923712608676442}
+{'k': 10, 'AP': 0.984509478515825, 'AUROC': 0.9611373881023427, 'cv_AP_mean': 0.9851097065855289, 'cv_AP_sd': 0.004496572368587518, 'cv_AUROC_mean': 0.9617873500131541, 'cv_AUROC_sd': 0.011187089380308707}
+{'k': 12, 'AP': 0.9870248928228093, 'AUROC': 0.9660616786235795, 'cv_AP_mean': 0.9869787333763703, 'cv_AP_sd': 0.0033178370877162797, 'cv_AUROC_mean': 0.9655459757213322, 'cv_AUROC_sd': 0.008774558045564117}
+{'k': 14, 'AP': 0.9864309481470106, 'AUROC': 0.9651252301441178, 'cv_AP_mean': 0.9868492458685463, 'cv_AP_sd': 0.0038644120635994614, 'cv_AUROC_mean': 0.9656450042288585, 'cv_AUROC_sd': 0.009724426454297613}
+{'k': 16, 'AP': 0.9875015613560332, 'AUROC': 0.9675615833915306, 'cv_AP_mean': 0.9876521981321789, 'cv_AP_sd': 0.004319770129843306, 'cv_AUROC_mean': 0.9675727551663827, 'cv_AUROC_sd': 0.01111064000741687}
+{'k': 18, 'AP': 0.9883871330775473, 'AUROC': 0.9693908323281062, 'cv_AP_mean': 0.9883108386825994, 'cv_AP_sd': 0.0038249207097876595, 'cv_AUROC_mean': 0.9689983942338671, 'cv_AUROC_sd': 0.010403635329000866}
+{'k': 20, 'AP': 0.9888231803705373, 'AUROC': 0.9707439210208875, 'cv_AP_mean': 0.9888883015470917, 'cv_AP_sd': 0.0033905042966013636, 'cv_AUROC_mean': 0.9706200035681689, 'cv_AUROC_sd': 0.009359859445755065}
+
+E29: GROUP ABLATION
+{'arm': 'without_spatial', 'n_features': 12, 'AP': 0.9746698653660046, 'AUROC': 0.9327304615579963, 'cv_AP_mean': 0.9748113892657179, 'cv_AP_sd': 0.004116438562586871, 'cv_AUROC_mean': 0.9330803963303582, 'cv_AUROC_sd': 0.009441426289453296}
+{'baseline': 'without_spatial', 'AP_gain': 0.014153315004532652, 'AP_ci_low': 0.009592453773679852, 'AP_ci_high': 0.019041525855789262, 'AUROC_gain': 0.03801345946289114, 'AUROC_ci_low': 0.02691416418005206, 'AUROC_ci_high': 0.05014810567583003}
+{'arm': 'without_reference', 'n_features': 16, 'AP': 0.9863084128123307, 'AUROC': 0.9643197257316994, 'cv_AP_mean': 0.986643245121615, 'cv_AP_sd': 0.003626936765702134, 'cv_AUROC_mean': 0.9649020518340305, 'cv_AUROC_sd': 0.010103226726543487}
+{'baseline': 'without_reference', 'AP_gain': 0.0025147675582065654, 'AP_ci_low': 0.0006520317792030438, 'AP_ci_high': 0.004492561853441854, 'AUROC_gain': 0.006424195289188028, 'AUROC_ci_low': 0.0020632618563901, 'AUROC_ci_high': 0.010971922417624364}
+{'arm': 'without_semantic', 'n_features': 17, 'AP': 0.9872206889875168, 'AUROC': 0.9672123992127484, 'cv_AP_mean': 0.9874083390830638, 'cv_AP_sd': 0.004518767481634204, 'cv_AUROC_mean': 0.9673162517347702, 'cv_AUROC_sd': 0.012198710804305967}
+{'baseline': 'without_semantic', 'AP_gain': 0.0016024913830204879, 'AP_ci_low': 0.0003394416092501379, 'AP_ci_high': 0.0030130893849985587, 'AUROC_gain': 0.003531521808139093, 'AUROC_ci_low': 0.0006941027553806628, 'AUROC_ci_high': 0.006551171354199364}
+{'arm': 'without_disagreement', 'n_features': 19, 'AP': 0.9880558897234824, 'AUROC': 0.96895832010666, 'cv_AP_mean': 0.9881583451595144, 'cv_AP_sd': 0.0025872089090717876, 'cv_AUROC_mean': 0.96908250347647, 'cv_AUROC_sd': 0.0075735578062853335}
+{'baseline': 'without_disagreement', 'AP_gain': 0.0007672906470549412, 'AP_ci_low': -0.00028657389048806494, 'AP_ci_high': 0.0018989823114349434, 'AUROC_gain': 0.0017856009142274143, 'AUROC_ci_low': -0.0005912323027109645, 'AUROC_ci_high': 0.004392677449050977}
+{'arm': 'without_area', 'n_features': 19, 'AP': 0.9850120555237313, 'AUROC': 0.9610223160434259, 'cv_AP_mean': 0.9853430193361208, 'cv_AP_sd': 0.0037874572919432024, 'cv_AUROC_mean': 0.9617684042005685, 'cv_AUROC_sd': 0.009095936008919234}
+{'baseline': 'without_area', 'AP_gain': 0.0038111248468060133, 'AP_ci_low': 0.0008801800884553096, 'AP_ci_high': 0.006572593605262709, 'AUROC_gain': 0.009721604977461551, 'AUROC_ci_low': 0.003015483143927397, 'AUROC_ci_high': 0.016058901022157367}
+
+E30: NESTED CV
+NESTED {'arm': 'B3_area_LR', 'fold': 0, 'inner_best_AP': 0.9734971229792797, 'best_params': '{"logisticregression__C": 0.01}', 'AP': 0.9623472791466305, 'AUROC': 0.910579473576821}
+NESTED {'arm': 'B3_area_LR', 'fold': 1, 'inner_best_AP': 0.9719012939802408, 'best_params': '{"logisticregression__C": 0.01}', 'AP': 0.968482006016705, 'AUROC': 0.9245009980039921}
+NESTED {'arm': 'B3_area_LR', 'fold': 2, 'inner_best_AP': 0.9701439847959209, 'best_params': '{"logisticregression__C": 0.01}', 'AP': 0.9739077750405769, 'AUROC': 0.9357820363917924}
+NESTED {'arm': 'B3_area_LR', 'fold': 3, 'inner_best_AP': 0.9709325158527659, 'best_params': '{"logisticregression__C": 0.01}', 'AP': 0.9726660419347322, 'AUROC': 0.9288127173373076}
+NESTED {'arm': 'B3_area_LR', 'fold': 4, 'inner_best_AP': 0.9691556280748991, 'best_params': '{"logisticregression__C": 0.01}', 'AP': 0.9792063250651534, 'AUROC': 0.948514948859166}
+NESTED SUMMARY {'arm': 'B3_area_LR', 'AP': 0.9711836372694596, 'AUROC': 0.9271970827249063, 'cv_AP_mean': 0.9713218854407595, 'cv_AP_sd': 0.006310040474736122, 'cv_AUROC_mean': 0.9296380348338158, 'cv_AUROC_sd': 0.01400344325346905}
+NESTED {'arm': 'B4_raw_LR', 'fold': 0, 'inner_best_AP': 0.937969179652856, 'best_params': '{"logisticregression__C": 0.1}', 'AP': 0.9464519568352555, 'AUROC': 0.8558457457661702}
+NESTED {'arm': 'B4_raw_LR', 'fold': 1, 'inner_best_AP': 0.937818147368969, 'best_params': '{"logisticregression__C": 1}', 'AP': 0.9475443857600601, 'AUROC': 0.8540918163672654}
+NESTED {'arm': 'B4_raw_LR', 'fold': 2, 'inner_best_AP': 0.9401757146130318, 'best_params': '{"logisticregression__C": 0.1}', 'AP': 0.9405578729469396, 'AUROC': 0.8522067363530779}
+NESTED {'arm': 'B4_raw_LR', 'fold': 3, 'inner_best_AP': 0.9421853779934275, 'best_params': '{"logisticregression__C": 0.1}', 'AP': 0.9320652713796054, 'AUROC': 0.8160953800298062}
+NESTED {'arm': 'B4_raw_LR', 'fold': 4, 'inner_best_AP': 0.9411777617601068, 'best_params': '{"logisticregression__C": 0.1}', 'AP': 0.936565743167665, 'AUROC': 0.8520849724626278}
+NESTED SUMMARY {'arm': 'B4_raw_LR', 'AP': 0.9398988858389239, 'AUROC': 0.8447360485048567, 'cv_AP_mean': 0.9406370460179051, 'cv_AP_sd': 0.00654945848621528, 'cv_AUROC_mean': 0.8460649301957895, 'cv_AUROC_sd': 0.01682432676031383}
+NESTED {'arm': 'B5_raw_RF', 'fold': 0, 'inner_best_AP': 0.951848916114963, 'best_params': '{"max_depth": null, "min_samples_leaf": 3, "n_estimators": 200}', 'AP': 0.9626723702207554, 'AUROC': 0.906243623750255}
+NESTED {'arm': 'B5_raw_RF', 'fold': 1, 'inner_best_AP': 0.9459030068753109, 'best_params': '{"max_depth": 8, "min_samples_leaf": 3, "n_estimators": 100}', 'AP': 0.9645050402048179, 'AUROC': 0.9075848303393214}
+NESTED {'arm': 'B5_raw_RF', 'fold': 2, 'inner_best_AP': 0.9588086662326791, 'best_params': '{"max_depth": 8, "min_samples_leaf": 3, "n_estimators": 100}', 'AP': 0.9568560143746483, 'AUROC': 0.9039876113046845}
+NESTED {'arm': 'B5_raw_RF', 'fold': 3, 'inner_best_AP': 0.958248429087225, 'best_params': '{"max_depth": 8, "min_samples_leaf": 3, "n_estimators": 100}', 'AP': 0.9522861725408995, 'AUROC': 0.8845504222553403}
+NESTED {'arm': 'B5_raw_RF', 'fold': 4, 'inner_best_AP': 0.9617367602203458, 'best_params': '{"max_depth": null, "min_samples_leaf": 3, "n_estimators": 100}', 'AP': 0.94102866114869, 'AUROC': 0.8814417781274587}
+NESTED SUMMARY {'arm': 'B5_raw_RF', 'AP': 0.9538987692863283, 'AUROC': 0.8959034347025585, 'cv_AP_mean': 0.9554696516979622, 'cv_AP_sd': 0.009408987042282194, 'cv_AUROC_mean': 0.8967616531554119, 'cv_AUROC_sd': 0.012679472907595312}
+NESTED {'arm': 'B6_raw_XGB', 'fold': 0, 'inner_best_AP': 0.9536588582590971, 'best_params': '{"learning_rate": 0.1, "max_depth": 2, "n_estimators": 200, "reg_lambda": 5}', 'AP': 0.961583283091723, 'AUROC': 0.8982860640685575}
+NESTED {'arm': 'B6_raw_XGB', 'fold': 1, 'inner_best_AP': 0.9485525272503329, 'best_params': '{"learning_rate": 0.1, "max_depth": 3, "n_estimators": 100, "reg_lambda": 5}', 'AP': 0.9629624450531995, 'AUROC': 0.9016467065868264}
+NESTED {'arm': 'B6_raw_XGB', 'fold': 2, 'inner_best_AP': 0.9604766936586463, 'best_params': '{"learning_rate": 0.05, "max_depth": 3, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9625955917139817, 'AUROC': 0.9094560588463028}
+NESTED {'arm': 'B6_raw_XGB', 'fold': 3, 'inner_best_AP': 0.9553684507487691, 'best_params': '{"learning_rate": 0.1, "max_depth": 3, "n_estimators": 100, "reg_lambda": 5}', 'AP': 0.951791598067067, 'AUROC': 0.8785891703924491}
+NESTED {'arm': 'B6_raw_XGB', 'fold': 4, 'inner_best_AP': 0.9596185629864844, 'best_params': '{"learning_rate": 0.1, "max_depth": 5, "n_estimators": 100, "reg_lambda": 5}', 'AP': 0.9359119870168842, 'AUROC': 0.8792781274586939}
+NESTED SUMMARY {'arm': 'B6_raw_XGB', 'AP': 0.954177744290569, 'AUROC': 0.891691400545997, 'cv_AP_mean': 0.9549689809885711, 'cv_AP_sd': 0.011608988249283305, 'cv_AUROC_mean': 0.8934512254705659, 'cv_AUROC_sd': 0.013860498320585547}
+NESTED {'arm': 'B7_MI_top8', 'fold': 0, 'inner_best_AP': 0.9846701609793668, 'best_params': '{"xgbclassifier__learning_rate": 0.1, "xgbclassifier__max_depth": 3, "xgbclassifier__n_estimators": 100, "xgbclassifier__reg_lambda": 1}', 'AP': 0.9774571384601236, 'AUROC': 0.9397061824117526}
+NESTED {'arm': 'B7_MI_top8', 'fold': 1, 'inner_best_AP': 0.983542791875215, 'best_params': '{"xgbclassifier__learning_rate": 0.1, "xgbclassifier__max_depth": 3, "xgbclassifier__n_estimators": 200, "xgbclassifier__reg_lambda": 5}', 'AP': 0.9844862028653067, 'AUROC': 0.9593812375249501}
+NESTED {'arm': 'B7_MI_top8', 'fold': 2, 'inner_best_AP': 0.981703520374667, 'best_params': '{"xgbclassifier__learning_rate": 0.1, "xgbclassifier__max_depth": 3, "xgbclassifier__n_estimators": 100, "xgbclassifier__reg_lambda": 1}', 'AP': 0.9819778326015247, 'AUROC': 0.957026713124274}
+NESTED {'arm': 'B7_MI_top8', 'fold': 3, 'inner_best_AP': 0.981075170854606, 'best_params': '{"xgbclassifier__learning_rate": 0.1, "xgbclassifier__max_depth": 3, "xgbclassifier__n_estimators": 100, "xgbclassifier__reg_lambda": 5}', 'AP': 0.983415541845279, 'AUROC': 0.9591654247391953}
+NESTED {'arm': 'B7_MI_top8', 'fold': 4, 'inner_best_AP': 0.979463654806609, 'best_params': '{"xgbclassifier__learning_rate": 0.1, "xgbclassifier__max_depth": 5, "xgbclassifier__n_estimators": 200, "xgbclassifier__reg_lambda": 5}', 'AP': 0.9898789032022284, 'AUROC': 0.9744295830055074}
+NESTED SUMMARY {'arm': 'B7_MI_top8', 'AP': 0.983130312535851, 'AUROC': 0.9574034981905911, 'cv_AP_mean': 0.9834431237948925, 'cv_AP_sd': 0.004485730988378558, 'cv_AUROC_mean': 0.9579418281611358, 'cv_AUROC_sd': 0.01233684885959804}
+NESTED {'arm': 'B8_raw_spatial', 'fold': 0, 'inner_best_AP': 0.9830563440510874, 'best_params': '{"learning_rate": 0.1, "max_depth": 5, "n_estimators": 100, "reg_lambda": 1}', 'AP': 0.979135287892365, 'AUROC': 0.9434809222607632}
+NESTED {'arm': 'B8_raw_spatial', 'fold': 1, 'inner_best_AP': 0.9826341813425147, 'best_params': '{"learning_rate": 0.1, "max_depth": 2, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9852308589006458, 'AUROC': 0.9594810379241517}
+NESTED {'arm': 'B8_raw_spatial', 'fold': 2, 'inner_best_AP': 0.9844984204534376, 'best_params': '{"learning_rate": 0.05, "max_depth": 5, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9839060932145942, 'AUROC': 0.966221447928765}
+NESTED {'arm': 'B8_raw_spatial', 'fold': 3, 'inner_best_AP': 0.9801324318432713, 'best_params': '{"learning_rate": 0.05, "max_depth": 3, "n_estimators": 200, "reg_lambda": 5}', 'AP': 0.9839524322964455, 'AUROC': 0.9600099354197715}
+NESTED {'arm': 'B8_raw_spatial', 'fold': 4, 'inner_best_AP': 0.9808947031644735, 'best_params': '{"learning_rate": 0.1, "max_depth": 5, "n_estimators": 100, "reg_lambda": 1}', 'AP': 0.9912993765991122, 'AUROC': 0.9777734067663256}
+NESTED SUMMARY {'arm': 'B8_raw_spatial', 'AP': 0.9834704180216711, 'AUROC': 0.9592783791505302, 'cv_AP_mean': 0.9847048097806326, 'cv_AP_sd': 0.0043585729687457804, 'cv_AUROC_mean': 0.9613933500599554, 'cv_AUROC_sd': 0.012430231596468735}
+NESTED {'arm': 'B9_full_LR', 'fold': 0, 'inner_best_AP': 0.9864104783980395, 'best_params': '{"logisticregression__C": 100}', 'AP': 0.9843039655430273, 'AUROC': 0.958171801673128}
+NESTED {'arm': 'B9_full_LR', 'fold': 1, 'inner_best_AP': 0.9876703249051753, 'best_params': '{"logisticregression__C": 100}', 'AP': 0.9845039828403412, 'AUROC': 0.9564870259481038}
+NESTED {'arm': 'B9_full_LR', 'fold': 2, 'inner_best_AP': 0.9847658302742737, 'best_params': '{"logisticregression__C": 10}', 'AP': 0.9882121929688621, 'AUROC': 0.9696089818041038}
+NESTED {'arm': 'B9_full_LR', 'fold': 3, 'inner_best_AP': 0.987985740997098, 'best_params': '{"logisticregression__C": 100}', 'AP': 0.9858661690291952, 'AUROC': 0.9632389468455043}
+NESTED {'arm': 'B9_full_LR', 'fold': 4, 'inner_best_AP': 0.9863908438944925, 'best_params': '{"logisticregression__C": 100}', 'AP': 0.9893745365058048, 'AUROC': 0.9719708890637293}
+NESTED SUMMARY {'arm': 'B9_full_LR', 'AP': 0.9863284559043306, 'AUROC': 0.9639864135610436, 'cv_AP_mean': 0.9864521693774462, 'cv_AP_sd': 0.00225784851025098, 'cv_AUROC_mean': 0.9638955290669138, 'cv_AUROC_sd': 0.0068178635805422145}
+NESTED {'arm': 'B10_full_RF', 'fold': 0, 'inner_best_AP': 0.9870193550684686, 'best_params': '{"max_depth": 8, "min_samples_leaf": 1, "n_estimators": 200}', 'AP': 0.9903975133469727, 'AUROC': 0.9717404611303816}
+NESTED {'arm': 'B10_full_RF', 'fold': 1, 'inner_best_AP': 0.987799445184829, 'best_params': '{"max_depth": 8, "min_samples_leaf": 1, "n_estimators": 200}', 'AP': 0.9899292061506118, 'AUROC': 0.9715568862275449}
+NESTED {'arm': 'B10_full_RF', 'fold': 2, 'inner_best_AP': 0.9873004724822149, 'best_params': '{"max_depth": null, "min_samples_leaf": 1, "n_estimators": 200}', 'AP': 0.9848630258319022, 'AUROC': 0.9653987611304684}
+NESTED {'arm': 'B10_full_RF', 'fold': 3, 'inner_best_AP': 0.9869435658022367, 'best_params': '{"max_depth": 8, "min_samples_leaf": 3, "n_estimators": 100}', 'AP': 0.9849894890478238, 'AUROC': 0.9617486338797815}
+NESTED {'arm': 'B10_full_RF', 'fold': 4, 'inner_best_AP': 0.9862782188870726, 'best_params': '{"max_depth": null, "min_samples_leaf": 1, "n_estimators": 200}', 'AP': 0.9902897490392526, 'AUROC': 0.9767407553107789}
+NESTED SUMMARY {'arm': 'B10_full_RF', 'AP': 0.9879921932429014, 'AUROC': 0.9691805282204304, 'cv_AP_mean': 0.9880937966833127, 'cv_AP_sd': 0.002897095585181475, 'cv_AUROC_mean': 0.969437099535791, 'cv_AUROC_sd': 0.005885640134110871}
+NESTED {'arm': 'EVA_AD', 'fold': 0, 'inner_best_AP': 0.9867464754900156, 'best_params': '{"learning_rate": 0.05, "max_depth": 2, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.983888795899585, 'AUROC': 0.9554172617833094}
+NESTED {'arm': 'EVA_AD', 'fold': 1, 'inner_best_AP': 0.9860714183571857, 'best_params': '{"learning_rate": 0.1, "max_depth": 2, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9920174530987924, 'AUROC': 0.9767465069860279}
+NESTED {'arm': 'EVA_AD', 'fold': 2, 'inner_best_AP': 0.9859705474967587, 'best_params': '{"learning_rate": 0.1, "max_depth": 2, "n_estimators": 200, "reg_lambda": 5}', 'AP': 0.9876548332709697, 'AUROC': 0.9701897018970189}
+NESTED {'arm': 'EVA_AD', 'fold': 3, 'inner_best_AP': 0.9862824155540855, 'best_params': '{"learning_rate": 0.1, "max_depth": 2, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9879403409588631, 'AUROC': 0.9700943864878292}
+NESTED {'arm': 'EVA_AD', 'fold': 4, 'inner_best_AP': 0.9845659498984931, 'best_params': '{"learning_rate": 0.1, "max_depth": 3, "n_estimators": 200, "reg_lambda": 1}', 'AP': 0.9926320493729541, 'AUROC': 0.9813139260424864}
+NESTED SUMMARY {'arm': 'EVA_AD', 'AP': 0.9889540647429174, 'AUROC': 0.9713867373500096, 'cv_AP_mean': 0.9888266945202329, 'cv_AP_sd': 0.0035778272063102154, 'cv_AUROC_mean': 0.9707523566393345, 'cv_AUROC_sd': 0.009790189297952402}
+
+ALL EXPERIMENTS COMPLETE

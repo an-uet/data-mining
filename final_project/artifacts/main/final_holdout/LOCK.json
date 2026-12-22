@@ -1,0 +1,65 @@
+{
+  "inputs": {
+    "features.csv": "c3f3dd910fba62115b7a6ae1275c350a1150af48d82672f08a9a452388b530a8",
+    "manifest.csv": "dd871c622f96c4f5be536299fb1b6174e389a02a814730f55ef7ad4321eb3c13",
+    "detector_config.json": "db605d353d117df3301c57832620f66ab09e5b94312212965227e73aa16b8e69",
+    "roi_selection.json": "9d68b8a7f5634a783c47057d73331e400590f257bb9e0ab10b9f0abdd59c1af7",
+    "oof_models/manifest.json": "330ad245740741ac7315991e44993d5f64faa8938efab91d23da1d5abe75f002",
+    "paired_comparison/oof_predictions.csv": "e521217025d0cbc925179bc8f11df7cf2e240330ae108bd464a4d22194940878",
+    "final_cpu_analysis/audit.json": "be02281a52754071c0d796582a19a07b9204896c6b39863dbbcf6b5d4e698d70"
+  },
+  "models": {
+    "B10_full_RF.joblib": "97ab23eb7c2d7906a50e79022a21f83aaa05f1477f53ee32737d29d41d1ac29b",
+    "EVA_AD.joblib": "37ea98d6127e6e2a09956e08fbaffe1a4bf2ea3e5ea6e334225090ade6623e69",
+    "B5_raw_RF.joblib": "9f1f78e5c6118942e7f03ec0d0ae47f8338976732fb3b32e98fc0c66e9199699",
+    "B6_raw_XGB.joblib": "3039cab10c1c94ec1104d8e9310b7c802dae19727ca8013f199c51c530f10a62",
+    "B9_full_LR.joblib": "f7ab4c5569b02d54bc0dfcc8dbda7507aa3160579445c2a48977b459d050a95f",
+    "B7_MI_top8.joblib": "f913293daa3f2fdcd1501a531704bd0a6d2a0e97f8b1187269ae872916f82ae4",
+    "B3_area_LR.joblib": "906afee5570d8d5cb98918da8463d36e653ac3f95c7b81a5aac56acde6c74789",
+    "B8_raw_spatial.joblib": "b39da3e94ef82b5046f5c9c70a60932e4015e0c2426c7239ba830a5566527e76",
+    "B4_raw_LR.joblib": "f48c0bcd5f6ff21f0476da7f81ab1508c3e436f44d3c254980bfe7f249ca7654",
+    "thresholds.csv": "bccf0805c8a5f3bbff71e8afb6c9728ad536647ff6ec582aab693c3f7d80a210"
+  },
+  "code_sha256": "9fa2cc175bfce6c7dac1263b8ff1f18ba8c44796f13b4be77f58b5d2d8522852",
+  "features": [
+    "visual_max",
+    "semantic_score",
+    "normal_similarity",
+    "anomaly_similarity",
+    "mean",
+    "std",
+    "p95",
+    "top5",
+    "area",
+    "entropy",
+    "components",
+    "largest",
+    "nearest",
+    "topk",
+    "local_distance",
+    "local_global_ratio",
+    "margin",
+    "prompt_variance",
+    "roi_gap",
+    "disagreement"
+  ],
+  "parameters": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "reg_lambda": 1,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "excluded": [
+    "bottle",
+    "carpet",
+    "hazelnut"
+  ],
+  "roi_method": "relative_0.7_all",
+  "threshold_rule": "maximum OOF score threshold achieving recall >= 0.95",
+  "bootstrap": 2000,
+  "seed": 2027,
+  "scope": "12 categories; no test metrics computed during prepare"
+}

@@ -1,0 +1,21 @@
+Samples: 3
+Arms: ['E3', 'E4']
+Model: qwen3-vl:8b-instruct
+Response diagnostics: content_length= 829 thinking_length= 0 done_reason= stop eval_count= 185
+864 metal_nut E3 ok correct: 1 iou: None seconds: 11.979528665542603 error: 
+Response diagnostics: content_length= 932 thinking_length= 0 done_reason= stop eval_count= 252
+864 metal_nut E4 ok correct: 1 iou: None seconds: 9.124233722686768 error: 
+Response diagnostics: content_length= 841 thinking_length= 0 done_reason= stop eval_count= 186
+1008 pill E3 ok correct: 0 iou: 0.0 seconds: 12.385270357131958 error: 
+Response diagnostics: content_length= 1303 thinking_length= 0 done_reason= stop eval_count= 316
+1008 pill E4 ok correct: 0 iou: 0.0 seconds: 10.181456804275513 error: 
+Response diagnostics: content_length= 805 thinking_length= 0 done_reason= stop eval_count= 177
+800 metal_nut E3 ok correct: 0 iou: 0.0 seconds: 11.849003553390503 error: 
+Response diagnostics: content_length= 1201 thinking_length= 0 done_reason= stop eval_count= 280
+800 metal_nut E4 ok correct: 0 iou: 0.0 seconds: 9.552576541900635 error: 
+
+=== EXPLANATION SUMMARY ===
+     n  visual_accuracy  visual_agreement  mean_bbox_iou    latency  errors
+arm                                                                        
+E3   3         0.333333          0.333333            0.0  12.071268       0
+E4   3         0.333333          0.333333            0.0   9.619422       0

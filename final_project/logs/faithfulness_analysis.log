@@ -1,0 +1,81 @@
+=== RECONSTRUCTION AUDIT ===
+Images: 120
+Max probability error: 1.1102230246251563e-16
+Max map error: 0.0
+Max feature error: 1.7763568394002505e-15
+Reconstruction: PASS
+
+=== COMMON SUBSET RESULTS ===
+                                   0         1
+control                       random       low
+n_common                          72        72
+fixed_contrast              2.579908  2.625829
+adaptive_contrast           3.760745  3.727899
+mean_margin_gain            1.180836  1.102069
+margin_ci_low               0.656562  0.554408
+margin_ci_high              1.703053  1.621215
+mean_probability_gain       0.102761  0.103249
+probability_ci_low          0.031463  0.035104
+probability_ci_high         0.175476  0.175857
+adaptive_win_rate           0.722222  0.680556
+wilcoxon_p                  0.000178   0.00174
+mean_fixed_area               0.0625    0.0625
+mean_adaptive_area          0.103215  0.103215
+median_area_ratio           1.012117  1.012117
+area_gain_spearman          0.525396  0.568936
+area_gain_p                 0.000002       0.0
+pixel_change_gain_spearman -0.190044 -0.177728
+pixel_change_gain_p         0.109828   0.13528
+
+=== CATEGORY COMPARISON ===
+control   category  n  fixed_contrast  adaptive_contrast  margin_gain  adaptive_area  fixed_area
+    low      cable  6       -0.085890           0.554748     0.640638       0.077105      0.0625
+    low    capsule  8        2.286463           2.298914     0.012451       0.130030      0.0625
+    low       grid  1        0.643749           2.095638     1.451889       0.348214      0.0625
+    low    leather 10        5.077353           5.065643    -0.011709       0.041958      0.0625
+    low  metal_nut  7        3.000845           4.939109     1.938264       0.109090      0.0625
+    low       pill  5        1.687308           2.769005     1.081697       0.115505      0.0625
+    low      screw  3        2.156675           0.377664    -1.779010       0.110797      0.0625
+    low       tile  6        2.108078           7.071655     4.963577       0.178249      0.0625
+    low toothbrush 10        1.817914           3.007370     1.189456       0.083863      0.0625
+    low transistor  7        4.603373           6.171843     1.568470       0.083671      0.0625
+    low       wood  3        2.431797           3.863777     1.431979       0.170168      0.0625
+    low     zipper  6        2.267831           2.847864     0.580033       0.080487      0.0625
+ random      cable  6       -0.046582           0.933942     0.980524       0.077105      0.0625
+ random    capsule  8        2.269011           2.275864     0.006853       0.130030      0.0625
+ random       grid  1        1.415109           2.034598     0.619489       0.348214      0.0625
+ random    leather 10        5.097143           5.178125     0.080982       0.041958      0.0625
+ random  metal_nut  7        2.979026           4.628249     1.649223       0.109090      0.0625
+ random       pill  5        1.122640           2.490456     1.367816       0.115505      0.0625
+ random      screw  3        2.214471           0.748889    -1.465582       0.110797      0.0625
+ random       tile  6        2.150969           7.087322     4.936353       0.178249      0.0625
+ random toothbrush 10        1.761917           3.065658     1.303742       0.083863      0.0625
+ random transistor  7        4.698105           6.350286     1.652181       0.083671      0.0625
+ random       wood  3        2.462269           3.836128     1.373859       0.170168      0.0625
+ random     zipper  6        1.930993           2.818274     0.887280       0.080487      0.0625
+
+=== INCLUDED VS EXCLUDED ===
+   group  n  mean_area  median_area  mean_base_probability  mean_target_margin_drop  mean_target_probability_drop  mean_pixel_change
+excluded 48   0.657573     0.646395               0.872608                 3.127763                      0.334828          24.351132
+included 72   0.103215     0.063257               0.969092                 3.552176                      0.296227          21.595516
+
+=== COVERAGE BY CATEGORY ===
+  category  n  included  mean_area  excluded  coverage
+     cable 10         6   0.369270         4       0.6
+   capsule 10         8   0.184303         2       0.8
+      grid 10         1   0.904464         9       0.1
+   leather 10        10   0.041958         0       1.0
+ metal_nut 10         7   0.277178         3       0.7
+      pill 10         5   0.315133         5       0.5
+     screw 10         3   0.570456         7       0.3
+      tile 10         6   0.364929         4       0.6
+toothbrush 10        10   0.083863         0       1.0
+transistor 10         7   0.263481         3       0.7
+      wood 10         3   0.284825         7       0.3
+    zipper 10         6   0.239634         4       0.6
+
+=== MISSING CONTROL REASONS ===
+roi       reason                                
+adaptive  no nonoverlapping matched-size control    48
+
+Analysis completed: artifacts/main/faithfulness_v2_development/analysis

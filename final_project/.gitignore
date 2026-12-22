@@ -1,0 +1,21 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.bak
+
+# MVTec AD images (own licence, 10 GB) and local model files
+/datasets/
+/toy_data/
+/toy_artifacts/
+/demo/banks/
+
+# artifacts: keep only the small result tables
+/artifacts/*
+!/artifacts/main/
+/artifacts/main/*
+!/artifacts/main/features.csv
+!/artifacts/main/detector_config.json
+!/artifacts/main/extraction.json
+!/artifacts/main/final_holdout/
+/artifacts/main/final_holdout/*.joblib

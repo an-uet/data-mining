@@ -1,0 +1,9 @@
+{
+  "bug": "Pandas Series.mask attribute collision",
+  "fix": "Use r['mask'] for Series rows",
+  "scope": "Failure figure and attribution analysis only",
+  "predictions_reused": true,
+  "model_retrained": false,
+  "threshold_changed": false,
+  "holdout_inference_repeated": false
+}

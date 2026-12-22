@@ -1,0 +1,63 @@
+{'feature_set': 'S1_visual', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.9880431409769214, 'cv_ap_std': 0.0026716398622691024, 'cv_auc_mean': 0.9658140589569161, 'cv_auc_std': 0.006237395803652619}
+{'feature_set': 'S1_visual', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.9847640721920123, 'cv_ap_std': 0.0032892575965545448, 'cv_auc_mean': 0.9564024943310658, 'cv_auc_std': 0.010333223860246736}
+{'feature_set': 'S1_visual', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.986603731527785, 'cv_ap_std': 0.0038662310801158423, 'cv_auc_mean': 0.964641723356009, 'cv_auc_std': 0.012440839273376546}
+{'feature_set': 'S2_area', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.9960102471323522, 'cv_ap_std': 0.0034445120269656726, 'cv_auc_mean': 0.9900963718820861, 'cv_auc_std': 0.008967737944223283}
+{'feature_set': 'S2_area', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.990449097139169, 'cv_ap_std': 0.012506846596542462, 'cv_auc_mean': 0.9844739229024944, 'cv_auc_std': 0.014800296222040264}
+{'feature_set': 'S2_area', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.9931553984775274, 'cv_ap_std': 0.0022971344380097133, 'cv_auc_mean': 0.98640589569161, 'cv_auc_std': 0.005118692905999971}
+{'feature_set': 'S3_semantic', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.8726805602015606, 'cv_ap_std': 0.011320497718088128, 'cv_auc_mean': 0.6990975056689341, 'cv_auc_std': 0.016278394332292997}
+{'feature_set': 'S3_semantic', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.9223132884642503, 'cv_ap_std': 0.017918066095471995, 'cv_auc_mean': 0.8140873015873016, 'cv_auc_std': 0.032842949850743035}
+{'feature_set': 'S3_semantic', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.9085772701473249, 'cv_ap_std': 0.033305062252397225, 'cv_auc_mean': 0.7828469387755103, 'cv_auc_std': 0.05876444428631441}
+{'feature_set': 'S4_visual_area', 'classifier': 'LR', 'dimension': 2, 'cv_ap_mean': 0.9942627530114633, 'cv_ap_std': 0.001709967947518378, 'cv_auc_mean': 0.9832585034013605, 'cv_auc_std': 0.005733534867981765}
+{'feature_set': 'S4_visual_area', 'classifier': 'RF', 'dimension': 2, 'cv_ap_mean': 0.9973619990173874, 'cv_ap_std': 0.0014258787236819963, 'cv_auc_mean': 0.992766439909297, 'cv_auc_std': 0.003919788259626878}
+{'feature_set': 'S4_visual_area', 'classifier': 'XGB', 'dimension': 2, 'cv_ap_mean': 0.9966546276649098, 'cv_ap_std': 0.0017911698175332165, 'cv_auc_mean': 0.9913492063492063, 'cv_auc_std': 0.004920634920634949}
+{'feature_set': 'S5_visual_semantic', 'classifier': 'LR', 'dimension': 2, 'cv_ap_mean': 0.9903015233211047, 'cv_ap_std': 0.0026731015390256342, 'cv_auc_mean': 0.9713900226757369, 'cv_auc_std': 0.006473418933487716}
+{'feature_set': 'S5_visual_semantic', 'classifier': 'RF', 'dimension': 2, 'cv_ap_mean': 0.994685874425356, 'cv_ap_std': 0.0015292926022580954, 'cv_auc_mean': 0.9841519274376417, 'cv_auc_std': 0.006170835921051679}
+{'feature_set': 'S5_visual_semantic', 'classifier': 'XGB', 'dimension': 2, 'cv_ap_mean': 0.9955496028954676, 'cv_ap_std': 0.002157803325142961, 'cv_auc_mean': 0.986437641723356, 'cv_auc_std': 0.007859112094650086}
+{'feature_set': 'S6_area_semantic', 'classifier': 'LR', 'dimension': 2, 'cv_ap_mean': 0.9959119992257932, 'cv_ap_std': 0.0039608693568163825, 'cv_auc_mean': 0.9875510204081633, 'cv_auc_std': 0.012812122484835268}
+{'feature_set': 'S6_area_semantic', 'classifier': 'RF', 'dimension': 2, 'cv_ap_mean': 0.9963860334531865, 'cv_ap_std': 0.003584712292827791, 'cv_auc_mean': 0.9893820861678003, 'cv_auc_std': 0.011685729343020491}
+{'feature_set': 'S6_area_semantic', 'classifier': 'XGB', 'dimension': 2, 'cv_ap_mean': 0.9961524748750902, 'cv_ap_std': 0.0013693658876159814, 'cv_auc_mean': 0.9902176870748299, 'cv_auc_std': 0.0033937814273814117}
+{'feature_set': 'S7_three_features', 'classifier': 'LR', 'dimension': 3, 'cv_ap_mean': 0.9947929745437344, 'cv_ap_std': 0.0010931539906139287, 'cv_auc_mean': 0.9844648526077098, 'cv_auc_std': 0.004685327474173304}
+{'feature_set': 'S7_three_features', 'classifier': 'RF', 'dimension': 3, 'cv_ap_mean': 0.9976221691711746, 'cv_ap_std': 0.0026998215507882234, 'cv_auc_mean': 0.9927891156462586, 'cv_auc_std': 0.008834113241223376}
+{'feature_set': 'S7_three_features', 'classifier': 'XGB', 'dimension': 3, 'cv_ap_mean': 0.9962593577379103, 'cv_ap_std': 0.0023092633876932605, 'cv_auc_mean': 0.9893537414965987, 'cv_auc_std': 0.0072255587362011625}
+{'feature_set': 'S8_four_features', 'classifier': 'LR', 'dimension': 4, 'cv_ap_mean': 0.9941838899239922, 'cv_ap_std': 0.0010812979148393334, 'cv_auc_mean': 0.9824965986394558, 'cv_auc_std': 0.00426601912497164}
+{'feature_set': 'S8_four_features', 'classifier': 'RF', 'dimension': 4, 'cv_ap_mean': 0.9973729174932181, 'cv_ap_std': 0.002418834453732871, 'cv_auc_mean': 0.9923922902494331, 'cv_auc_std': 0.007563165652964782}
+{'feature_set': 'S8_four_features', 'classifier': 'XGB', 'dimension': 4, 'cv_ap_mean': 0.9953170282290783, 'cv_ap_std': 0.0043411146092029234, 'cv_auc_mean': 0.9875170068027209, 'cv_auc_std': 0.010892169340609034}
+{'feature_set': 'S9_raw', 'classifier': 'LR', 'dimension': 4, 'cv_ap_mean': 0.9993777042348471, 'cv_ap_std': 0.0009165591783703624, 'cv_auc_mean': 0.9983786848072562, 'cv_auc_std': 0.0023781432516035224}
+{'feature_set': 'S9_raw', 'classifier': 'RF', 'dimension': 4, 'cv_ap_mean': 0.9979360184938459, 'cv_ap_std': 0.0013512482299201623, 'cv_auc_mean': 0.994482993197279, 'cv_auc_std': 0.003687827821797381}
+{'feature_set': 'S9_raw', 'classifier': 'XGB', 'dimension': 4, 'cv_ap_mean': 0.9980069295409475, 'cv_ap_std': 0.0013335234872548318, 'cv_auc_mean': 0.9948163265306121, 'cv_auc_std': 0.003550171776627747}
+{'feature_set': 'S10_full', 'classifier': 'LR', 'dimension': 20, 'cv_ap_mean': 0.9982400960384155, 'cv_ap_std': 0.0014824896424255423, 'cv_auc_mean': 0.9951473922902494, 'cv_auc_std': 0.0041678966824083815}
+{'feature_set': 'S10_full', 'classifier': 'RF', 'dimension': 20, 'cv_ap_mean': 0.9988093978332074, 'cv_ap_std': 0.0013215414207687118, 'cv_auc_mean': 0.9967913832199548, 'cv_auc_std': 0.00368150907687994}
+{'feature_set': 'S10_full', 'classifier': 'XGB', 'dimension': 20, 'cv_ap_mean': 0.9989103321008084, 'cv_ap_std': 0.0006197034132642663, 'cv_auc_mean': 0.99718820861678, 'cv_auc_std': 0.0015992424201819006}
+
+=== FINAL DEVELOPMENT RESULTS ===
+       feature_set classifier  dimension  cv_ap_mean  cv_ap_std  cv_auc_mean  cv_auc_std
+            S9_raw         LR          4    0.999378   0.000917     0.998379    0.002378
+          S10_full        XGB         20    0.998910   0.000620     0.997188    0.001599
+          S10_full         RF         20    0.998809   0.001322     0.996791    0.003682
+          S10_full         LR         20    0.998240   0.001482     0.995147    0.004168
+            S9_raw        XGB          4    0.998007   0.001334     0.994816    0.003550
+            S9_raw         RF          4    0.997936   0.001351     0.994483    0.003688
+ S7_three_features         RF          3    0.997622   0.002700     0.992789    0.008834
+  S8_four_features         RF          4    0.997373   0.002419     0.992392    0.007563
+    S4_visual_area         RF          2    0.997362   0.001426     0.992766    0.003920
+    S4_visual_area        XGB          2    0.996655   0.001791     0.991349    0.004921
+  S6_area_semantic         RF          2    0.996386   0.003585     0.989382    0.011686
+ S7_three_features        XGB          3    0.996259   0.002309     0.989354    0.007226
+  S6_area_semantic        XGB          2    0.996152   0.001369     0.990218    0.003394
+           S2_area         LR          1    0.996010   0.003445     0.990096    0.008968
+  S6_area_semantic         LR          2    0.995912   0.003961     0.987551    0.012812
+S5_visual_semantic        XGB          2    0.995550   0.002158     0.986438    0.007859
+  S8_four_features        XGB          4    0.995317   0.004341     0.987517    0.010892
+ S7_three_features         LR          3    0.994793   0.001093     0.984465    0.004685
+S5_visual_semantic         RF          2    0.994686   0.001529     0.984152    0.006171
+    S4_visual_area         LR          2    0.994263   0.001710     0.983259    0.005734
+  S8_four_features         LR          4    0.994184   0.001081     0.982497    0.004266
+           S2_area        XGB          1    0.993155   0.002297     0.986406    0.005119
+           S2_area         RF          1    0.990449   0.012507     0.984474    0.014800
+S5_visual_semantic         LR          2    0.990302   0.002673     0.971390    0.006473
+         S1_visual         LR          1    0.988043   0.002672     0.965814    0.006237
+         S1_visual        XGB          1    0.986604   0.003866     0.964642    0.012441
+         S1_visual         RF          1    0.984764   0.003289     0.956402    0.010333
+       S3_semantic         RF          1    0.922313   0.017918     0.814087    0.032843
+       S3_semantic        XGB          1    0.908577   0.033305     0.782847    0.058764
+       S3_semantic         LR          1    0.872681   0.011320     0.699098    0.016278

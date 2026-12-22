@@ -1,0 +1,60 @@
+Development samples: 1133
+Categories: 12
+Excluded pilot: ['bottle', 'carpet', 'hazelnut']
+{'feature_set': 'M1_visual', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.9214727570908966, 'cv_ap_std': 0.006599953060777462, 'cv_auc_mean': 0.7897209528112183, 'cv_auc_std': 0.011887928203849067}
+{'feature_set': 'M1_visual', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.9153988685814671, 'cv_ap_std': 0.006906619709893173, 'cv_auc_mean': 0.7852599818451595, 'cv_auc_std': 0.00839468481503382}
+{'feature_set': 'M1_visual', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.9136273397685482, 'cv_ap_std': 0.005730997510283125, 'cv_auc_mean': 0.7820395066279209, 'cv_auc_std': 0.008708581380239777}
+{'feature_set': 'M2_semantic_raw', 'classifier': 'LR', 'dimension': 3, 'cv_ap_mean': 0.8282788700982475, 'cv_ap_std': 0.008345837907247513, 'cv_auc_mean': 0.6326896671007476, 'cv_auc_std': 0.014551342643707353}
+{'feature_set': 'M2_semantic_raw', 'classifier': 'RF', 'dimension': 3, 'cv_ap_mean': 0.8762318318923132, 'cv_ap_std': 0.013254645614834115, 'cv_auc_mean': 0.7351859974464676, 'cv_auc_std': 0.019492051612538475}
+{'feature_set': 'M2_semantic_raw', 'classifier': 'XGB', 'dimension': 3, 'cv_ap_mean': 0.8720476884208364, 'cv_ap_std': 0.01233133426340142, 'cv_auc_mean': 0.7250065980155638, 'cv_auc_std': 0.021076035447446972}
+{'feature_set': 'M3_visual_spatial', 'classifier': 'LR', 'dimension': 9, 'cv_ap_mean': 0.9747434360972902, 'cv_ap_std': 0.003928513582949796, 'cv_auc_mean': 0.9353517422440876, 'cv_auc_std': 0.010944398677579303}
+{'feature_set': 'M3_visual_spatial', 'classifier': 'RF', 'dimension': 9, 'cv_ap_mean': 0.982484842508696, 'cv_ap_std': 0.003558826784077025, 'cv_auc_mean': 0.9535051635769086, 'cv_auc_std': 0.009382746225644573}
+{'feature_set': 'M3_visual_spatial', 'classifier': 'XGB', 'dimension': 9, 'cv_ap_mean': 0.9835197937333868, 'cv_ap_std': 0.006386455977597872, 'cv_auc_mean': 0.9581888692062339, 'cv_auc_std': 0.016401947192906365}
+{'feature_set': 'M4_visual_spatial_reference', 'classifier': 'LR', 'dimension': 13, 'cv_ap_mean': 0.9795133769045723, 'cv_ap_std': 0.0038893710222531216, 'cv_auc_mean': 0.9467046711244906, 'cv_auc_std': 0.0098231450707515}
+{'feature_set': 'M4_visual_spatial_reference', 'classifier': 'RF', 'dimension': 13, 'cv_ap_mean': 0.983545458535148, 'cv_ap_std': 0.003209815305208698, 'cv_auc_mean': 0.9573137419728426, 'cv_auc_std': 0.006755808784550982}
+{'feature_set': 'M4_visual_spatial_reference', 'classifier': 'XGB', 'dimension': 13, 'cv_ap_mean': 0.9860537869487906, 'cv_ap_std': 0.0036066607160742136, 'cv_auc_mean': 0.9636789280034253, 'cv_auc_std': 0.009626267679368318}
+{'feature_set': 'M5_semantic_all', 'classifier': 'LR', 'dimension': 6, 'cv_ap_mean': 0.8686798006935333, 'cv_ap_std': 0.012535135227280196, 'cv_auc_mean': 0.7187004881714192, 'cv_auc_std': 0.025114238268872935}
+{'feature_set': 'M5_semantic_all', 'classifier': 'RF', 'dimension': 6, 'cv_ap_mean': 0.9087591524562969, 'cv_ap_std': 0.0056040743530897195, 'cv_auc_mean': 0.792552916586514, 'cv_auc_std': 0.01562834305208993}
+{'feature_set': 'M5_semantic_all', 'classifier': 'XGB', 'dimension': 6, 'cv_ap_mean': 0.907527313632125, 'cv_ap_std': 0.009960029963923952, 'cv_auc_mean': 0.7921539109850555, 'cv_auc_std': 0.02460413680540343}
+{'feature_set': 'M6_visual_semantic_raw', 'classifier': 'LR', 'dimension': 4, 'cv_ap_mean': 0.940788601358998, 'cv_ap_std': 0.0066548938212489615, 'cv_auc_mean': 0.8471812432386239, 'cv_auc_std': 0.016010985320087025}
+{'feature_set': 'M6_visual_semantic_raw', 'classifier': 'RF', 'dimension': 4, 'cv_ap_mean': 0.9522139277595368, 'cv_ap_std': 0.0072521911152983376, 'cv_auc_mean': 0.8840908662413781, 'cv_auc_std': 0.014602869838469194}
+{'feature_set': 'M6_visual_semantic_raw', 'classifier': 'XGB', 'dimension': 4, 'cv_ap_mean': 0.958072281708582, 'cv_ap_std': 0.008837882571897333, 'cv_auc_mean': 0.8973730765127531, 'cv_auc_std': 0.014000773582125018}
+{'feature_set': 'M7_visual_spatial_semantic', 'classifier': 'LR', 'dimension': 12, 'cv_ap_mean': 0.9752761447869887, 'cv_ap_std': 0.004080400632345933, 'cv_auc_mean': 0.9379908623339677, 'cv_auc_std': 0.012367719729372883}
+{'feature_set': 'M7_visual_spatial_semantic', 'classifier': 'RF', 'dimension': 12, 'cv_ap_mean': 0.9833055943028011, 'cv_ap_std': 0.0030589737806776067, 'cv_auc_mean': 0.9565657358703824, 'cv_auc_std': 0.007931775239390142}
+{'feature_set': 'M7_visual_spatial_semantic', 'classifier': 'XGB', 'dimension': 12, 'cv_ap_mean': 0.9847620796738259, 'cv_ap_std': 0.005775370802050489, 'cv_auc_mean': 0.9612167277692049, 'cv_auc_std': 0.015434684844143037}
+{'feature_set': 'M8_without_disagreement', 'classifier': 'LR', 'dimension': 19, 'cv_ap_mean': 0.9833064722144048, 'cv_ap_std': 0.0033748062185896452, 'cv_auc_mean': 0.95610199478479, 'cv_auc_std': 0.008879432419065886}
+{'feature_set': 'M8_without_disagreement', 'classifier': 'RF', 'dimension': 19, 'cv_ap_mean': 0.9851420714516428, 'cv_ap_std': 0.0031385033800915237, 'cv_auc_mean': 0.9614601981363077, 'cv_auc_std': 0.006797537400757714}
+{'feature_set': 'M8_without_disagreement', 'classifier': 'XGB', 'dimension': 19, 'cv_ap_mean': 0.9881583451595144, 'cv_ap_std': 0.0025872089090717876, 'cv_auc_mean': 0.96908250347647, 'cv_auc_std': 0.0075735578062853335}
+{'feature_set': 'M9_full', 'classifier': 'LR', 'dimension': 20, 'cv_ap_mean': 0.9849420249906793, 'cv_ap_std': 0.003308579099766723, 'cv_auc_mean': 0.9608523839683946, 'cv_auc_std': 0.007256281500547172}
+{'feature_set': 'M9_full', 'classifier': 'RF', 'dimension': 20, 'cv_ap_mean': 0.9846918865010199, 'cv_ap_std': 0.0029752239660605106, 'cv_auc_mean': 0.9604599541173462, 'cv_auc_std': 0.0060886571810954224}
+{'feature_set': 'M9_full', 'classifier': 'XGB', 'dimension': 20, 'cv_ap_mean': 0.9888883015470917, 'cv_ap_std': 0.0033905042966013636, 'cv_auc_mean': 0.9706200035681689, 'cv_auc_std': 0.009359859445755065}
+
+=== FINAL DEVELOPMENT RESULTS ===
+                feature_set classifier  dimension  cv_ap_mean  cv_ap_std  cv_auc_mean  cv_auc_std
+                    M9_full        XGB         20    0.988888   0.003391     0.970620    0.009360
+    M8_without_disagreement        XGB         19    0.988158   0.002587     0.969083    0.007574
+M4_visual_spatial_reference        XGB         13    0.986054   0.003607     0.963679    0.009626
+    M8_without_disagreement         RF         19    0.985142   0.003139     0.961460    0.006798
+                    M9_full         LR         20    0.984942   0.003309     0.960852    0.007256
+ M7_visual_spatial_semantic        XGB         12    0.984762   0.005775     0.961217    0.015435
+                    M9_full         RF         20    0.984692   0.002975     0.960460    0.006089
+M4_visual_spatial_reference         RF         13    0.983545   0.003210     0.957314    0.006756
+          M3_visual_spatial        XGB          9    0.983520   0.006386     0.958189    0.016402
+    M8_without_disagreement         LR         19    0.983306   0.003375     0.956102    0.008879
+ M7_visual_spatial_semantic         RF         12    0.983306   0.003059     0.956566    0.007932
+          M3_visual_spatial         RF          9    0.982485   0.003559     0.953505    0.009383
+M4_visual_spatial_reference         LR         13    0.979513   0.003889     0.946705    0.009823
+ M7_visual_spatial_semantic         LR         12    0.975276   0.004080     0.937991    0.012368
+          M3_visual_spatial         LR          9    0.974743   0.003929     0.935352    0.010944
+     M6_visual_semantic_raw        XGB          4    0.958072   0.008838     0.897373    0.014001
+     M6_visual_semantic_raw         RF          4    0.952214   0.007252     0.884091    0.014603
+     M6_visual_semantic_raw         LR          4    0.940789   0.006655     0.847181    0.016011
+                  M1_visual         LR          1    0.921473   0.006600     0.789721    0.011888
+                  M1_visual         RF          1    0.915399   0.006907     0.785260    0.008395
+                  M1_visual        XGB          1    0.913627   0.005731     0.782040    0.008709
+            M5_semantic_all         RF          6    0.908759   0.005604     0.792553    0.015628
+            M5_semantic_all        XGB          6    0.907527   0.009960     0.792154    0.024604
+            M2_semantic_raw         RF          3    0.876232   0.013255     0.735186    0.019492
+            M2_semantic_raw        XGB          3    0.872048   0.012331     0.725007    0.021076
+            M5_semantic_all         LR          6    0.868680   0.012535     0.718700    0.025114
+            M2_semantic_raw         LR          3    0.828279   0.008346     0.632690    0.014551

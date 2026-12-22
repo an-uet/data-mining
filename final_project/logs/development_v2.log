@@ -1,0 +1,70 @@
+Development samples: 1133
+Categories: 12
+Excluded pilot: ['bottle', 'carpet', 'hazelnut']
+{'feature_set': 'T1_visual', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.9214727570908966, 'cv_ap_std': 0.006599953060777462, 'cv_auc_mean': 0.7897209528112183, 'cv_auc_std': 0.011887928203849067}
+{'feature_set': 'T1_visual', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.9153988685814671, 'cv_ap_std': 0.006906619709893173, 'cv_auc_mean': 0.7852599818451595, 'cv_auc_std': 0.00839468481503382}
+{'feature_set': 'T1_visual', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.9136273397685482, 'cv_ap_std': 0.005730997510283125, 'cv_auc_mean': 0.7820395066279209, 'cv_auc_std': 0.008708581380239777}
+{'feature_set': 'T2_area', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.9713218854407595, 'cv_ap_std': 0.006310040474736122, 'cv_auc_mean': 0.9296380348338158, 'cv_auc_std': 0.01400344325346905}
+{'feature_set': 'T2_area', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.9665293840140882, 'cv_ap_std': 0.010580153910920398, 'cv_auc_mean': 0.9255681970386721, 'cv_auc_std': 0.014837766763220265}
+{'feature_set': 'T2_area', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.9656274662431328, 'cv_ap_std': 0.010011449986899696, 'cv_auc_mean': 0.9258129746026296, 'cv_auc_std': 0.013727185322451546}
+{'feature_set': 'T3_semantic', 'classifier': 'LR', 'dimension': 1, 'cv_ap_mean': 0.8285000691178201, 'cv_ap_std': 0.0090275572577681, 'cv_auc_mean': 0.6317937766597638, 'cv_auc_std': 0.016202491702295548}
+{'feature_set': 'T3_semantic', 'classifier': 'RF', 'dimension': 1, 'cv_ap_mean': 0.8397797445723476, 'cv_ap_std': 0.013038564079931932, 'cv_auc_mean': 0.6590149222521395, 'cv_auc_std': 0.019115654406415394}
+{'feature_set': 'T3_semantic', 'classifier': 'XGB', 'dimension': 1, 'cv_ap_mean': 0.835107432173, 'cv_ap_std': 0.009369890817760636, 'cv_auc_mean': 0.654522251089424, 'cv_auc_std': 0.013742951544469981}
+{'feature_set': 'T4_visual_area', 'classifier': 'LR', 'dimension': 2, 'cv_ap_mean': 0.9713994717685963, 'cv_ap_std': 0.005433908810065038, 'cv_auc_mean': 0.9267169298244738, 'cv_auc_std': 0.011358241140269785}
+{'feature_set': 'T4_visual_area', 'classifier': 'RF', 'dimension': 2, 'cv_ap_mean': 0.9739020486593667, 'cv_ap_std': 0.003806663506555308, 'cv_auc_mean': 0.9350751671040382, 'cv_auc_std': 0.00899915753790258}
+{'feature_set': 'T4_visual_area', 'classifier': 'XGB', 'dimension': 2, 'cv_ap_mean': 0.9728215178658095, 'cv_ap_std': 0.004494012278574689, 'cv_auc_mean': 0.9321851462949068, 'cv_auc_std': 0.009080303740157244}
+{'feature_set': 'T5_raw', 'classifier': 'LR', 'dimension': 4, 'cv_ap_mean': 0.940788601358998, 'cv_ap_std': 0.0066548938212489615, 'cv_auc_mean': 0.8471812432386239, 'cv_auc_std': 0.016010985320087025}
+{'feature_set': 'T5_raw', 'classifier': 'RF', 'dimension': 4, 'cv_ap_mean': 0.9522139277595368, 'cv_ap_std': 0.0072521911152983376, 'cv_auc_mean': 0.8840908662413781, 'cv_auc_std': 0.014602869838469194}
+{'feature_set': 'T5_raw', 'classifier': 'XGB', 'dimension': 4, 'cv_ap_mean': 0.958072281708582, 'cv_ap_std': 0.008837882571897333, 'cv_auc_mean': 0.8973730765127531, 'cv_auc_std': 0.014000773582125018}
+{'feature_set': 'T6_raw_area', 'classifier': 'LR', 'dimension': 5, 'cv_ap_mean': 0.9720448399324505, 'cv_ap_std': 0.003440747804562806, 'cv_auc_mean': 0.9306944464126664, 'cv_auc_std': 0.007916786667826244}
+{'feature_set': 'T6_raw_area', 'classifier': 'RF', 'dimension': 5, 'cv_ap_mean': 0.976836676437193, 'cv_ap_std': 0.004460020399544027, 'cv_auc_mean': 0.942647390967684, 'cv_auc_std': 0.009464827426644892}
+{'feature_set': 'T6_raw_area', 'classifier': 'XGB', 'dimension': 5, 'cv_ap_mean': 0.9789262206661725, 'cv_ap_std': 0.0048091515466504526, 'cv_auc_mean': 0.9484840251800758, 'cv_auc_std': 0.01338838985819931}
+{'feature_set': 'T7_raw_area_top5', 'classifier': 'LR', 'dimension': 6, 'cv_ap_mean': 0.9717205720122367, 'cv_ap_std': 0.0037409166557664892, 'cv_auc_mean': 0.9294377905446126, 'cv_auc_std': 0.00905897777139048}
+{'feature_set': 'T7_raw_area_top5', 'classifier': 'RF', 'dimension': 6, 'cv_ap_mean': 0.9784390413351435, 'cv_ap_std': 0.004382932539531629, 'cv_auc_mean': 0.9462057318641641, 'cv_auc_std': 0.009393477439304654}
+{'feature_set': 'T7_raw_area_top5', 'classifier': 'XGB', 'dimension': 6, 'cv_ap_mean': 0.9804323627677489, 'cv_ap_std': 0.005825862495325275, 'cv_auc_mean': 0.9514810504760691, 'cv_auc_std': 0.014538539897771052}
+{'feature_set': 'T8_raw_spatial', 'classifier': 'LR', 'dimension': 12, 'cv_ap_mean': 0.9752761447869887, 'cv_ap_std': 0.004080400632345933, 'cv_auc_mean': 0.9379908623339677, 'cv_auc_std': 0.012367719729372883}
+{'feature_set': 'T8_raw_spatial', 'classifier': 'RF', 'dimension': 12, 'cv_ap_mean': 0.9833055943028011, 'cv_ap_std': 0.0030589737806776067, 'cv_auc_mean': 0.9565657358703824, 'cv_auc_std': 0.007931775239390142}
+{'feature_set': 'T8_raw_spatial', 'classifier': 'XGB', 'dimension': 12, 'cv_ap_mean': 0.9847620796738259, 'cv_ap_std': 0.005775370802050489, 'cv_auc_mean': 0.9612167277692049, 'cv_auc_std': 0.015434684844143037}
+{'feature_set': 'T9_topk', 'classifier': 'LR', 'dimension': 8, 'cv_ap_mean': 0.9750965166805805, 'cv_ap_std': 0.0048032569832628345, 'cv_auc_mean': 0.9348379865139517, 'cv_auc_std': 0.009970662187103076}
+{'feature_set': 'T9_topk', 'classifier': 'RF', 'dimension': 8, 'cv_ap_mean': 0.980561294172783, 'cv_ap_std': 0.004004519761213195, 'cv_auc_mean': 0.9498224175786752, 'cv_auc_std': 0.009156410991500427}
+{'feature_set': 'T9_topk', 'classifier': 'XGB', 'dimension': 8, 'cv_ap_mean': 0.983449519910206, 'cv_ap_std': 0.004349579023263777, 'cv_auc_mean': 0.957927051975977, 'cv_auc_std': 0.011923712608676442}
+{'feature_set': 'T10_full', 'classifier': 'LR', 'dimension': 20, 'cv_ap_mean': 0.9849420249906793, 'cv_ap_std': 0.003308579099766723, 'cv_auc_mean': 0.9608523839683946, 'cv_auc_std': 0.007256281500547172}
+{'feature_set': 'T10_full', 'classifier': 'RF', 'dimension': 20, 'cv_ap_mean': 0.9846918865010199, 'cv_ap_std': 0.0029752239660605106, 'cv_auc_mean': 0.9604599541173462, 'cv_auc_std': 0.0060886571810954224}
+{'feature_set': 'T10_full', 'classifier': 'XGB', 'dimension': 20, 'cv_ap_mean': 0.9888883015470917, 'cv_ap_std': 0.0033905042966013636, 'cv_auc_mean': 0.9706200035681689, 'cv_auc_std': 0.009359859445755065}
+
+=== FINAL DEVELOPMENT RESULTS ===
+     feature_set classifier  dimension  cv_ap_mean  cv_ap_std  cv_auc_mean  cv_auc_std
+        T10_full        XGB         20    0.988888   0.003391     0.970620    0.009360
+        T10_full         LR         20    0.984942   0.003309     0.960852    0.007256
+  T8_raw_spatial        XGB         12    0.984762   0.005775     0.961217    0.015435
+        T10_full         RF         20    0.984692   0.002975     0.960460    0.006089
+         T9_topk        XGB          8    0.983450   0.004350     0.957927    0.011924
+  T8_raw_spatial         RF         12    0.983306   0.003059     0.956566    0.007932
+         T9_topk         RF          8    0.980561   0.004005     0.949822    0.009156
+T7_raw_area_top5        XGB          6    0.980432   0.005826     0.951481    0.014539
+     T6_raw_area        XGB          5    0.978926   0.004809     0.948484    0.013388
+T7_raw_area_top5         RF          6    0.978439   0.004383     0.946206    0.009393
+     T6_raw_area         RF          5    0.976837   0.004460     0.942647    0.009465
+  T8_raw_spatial         LR         12    0.975276   0.004080     0.937991    0.012368
+         T9_topk         LR          8    0.975097   0.004803     0.934838    0.009971
+  T4_visual_area         RF          2    0.973902   0.003807     0.935075    0.008999
+  T4_visual_area        XGB          2    0.972822   0.004494     0.932185    0.009080
+     T6_raw_area         LR          5    0.972045   0.003441     0.930694    0.007917
+T7_raw_area_top5         LR          6    0.971721   0.003741     0.929438    0.009059
+  T4_visual_area         LR          2    0.971399   0.005434     0.926717    0.011358
+         T2_area         LR          1    0.971322   0.006310     0.929638    0.014003
+         T2_area         RF          1    0.966529   0.010580     0.925568    0.014838
+         T2_area        XGB          1    0.965627   0.010011     0.925813    0.013727
+          T5_raw        XGB          4    0.958072   0.008838     0.897373    0.014001
+          T5_raw         RF          4    0.952214   0.007252     0.884091    0.014603
+          T5_raw         LR          4    0.940789   0.006655     0.847181    0.016011
+       T1_visual         LR          1    0.921473   0.006600     0.789721    0.011888
+       T1_visual         RF          1    0.915399   0.006907     0.785260    0.008395
+       T1_visual        XGB          1    0.913627   0.005731     0.782040    0.008709
+     T3_semantic         RF          1    0.839780   0.013039     0.659015    0.019116
+     T3_semantic        XGB          1    0.835107   0.009370     0.654522    0.013743
+     T3_semantic         LR          1    0.828500   0.009028     0.631794    0.016202
+Traceback (most recent call last):
+  File "experiments/development_v2.py", line 194, in <module>
+    PY
+NameError: name 'PY' is not defined

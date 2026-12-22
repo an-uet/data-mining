@@ -1,0 +1,188 @@
+Development images: 1133
+Categories: 12
+Normal: 304
+Anomaly: 829
+
+Evaluating cable: 120 images
+category                cable
+n_images                  120
+n_anomaly                  74
+pixel_auroc          0.982026
+pixel_ap             0.669219
+aupro_030            0.918269
+bbox_iou             0.382751
+iou_at_05            0.189189
+gt_coverage          0.532261
+box_precision        0.692188
+pointing_accuracy    0.797297
+
+Evaluating capsule: 105 images
+category              capsule
+n_images                  105
+n_anomaly                  87
+pixel_auroc          0.980046
+pixel_ap             0.406756
+aupro_030            0.889057
+bbox_iou             0.126214
+iou_at_05            0.034483
+gt_coverage          0.516527
+box_precision        0.179151
+pointing_accuracy    0.413793
+
+Evaluating grid: 63 images
+category                 grid
+n_images                   63
+n_anomaly                  46
+pixel_auroc          0.940603
+pixel_ap             0.202846
+aupro_030            0.817234
+bbox_iou             0.097615
+iou_at_05                 0.0
+gt_coverage          0.197182
+box_precision        0.349559
+pointing_accuracy    0.282609
+
+Evaluating leather: 100 images
+category              leather
+n_images                  100
+n_anomaly                  74
+pixel_auroc          0.992506
+pixel_ap             0.442038
+aupro_030            0.976705
+bbox_iou             0.180729
+iou_at_05            0.013514
+gt_coverage          0.929019
+box_precision        0.210752
+pointing_accuracy    0.743243
+
+Evaluating metal_nut: 92 images
+category             metal_nut
+n_images                    92
+n_anomaly                   74
+pixel_auroc           0.983225
+pixel_ap              0.859846
+aupro_030             0.926481
+bbox_iou              0.307442
+iou_at_05             0.202703
+gt_coverage           0.531984
+box_precision         0.700962
+pointing_accuracy     0.918919
+
+Evaluating pill: 134 images
+category                 pill
+n_images                  134
+n_anomaly                 113
+pixel_auroc          0.976648
+pixel_ap             0.760296
+aupro_030            0.920699
+bbox_iou             0.227144
+iou_at_05            0.088496
+gt_coverage          0.660433
+box_precision        0.351855
+pointing_accuracy    0.610619
+
+Evaluating screw: 128 images
+category                screw
+n_images                  128
+n_anomaly                  95
+pixel_auroc          0.952115
+pixel_ap             0.080301
+aupro_030            0.816015
+bbox_iou             0.048559
+iou_at_05                 0.0
+gt_coverage          0.452725
+box_precision        0.049805
+pointing_accuracy    0.210526
+
+Evaluating tile: 93 images
+category                 tile
+n_images                   93
+n_anomaly                  67
+pixel_auroc          0.957003
+pixel_ap             0.541467
+aupro_030            0.877299
+bbox_iou               0.2957
+iou_at_05            0.134328
+gt_coverage          0.338583
+box_precision        0.877837
+pointing_accuracy    0.895522
+
+Evaluating toothbrush: 34 images
+category             toothbrush
+n_images                     34
+n_anomaly                    24
+pixel_auroc            0.984312
+pixel_ap               0.493597
+aupro_030              0.825694
+bbox_iou               0.233953
+iou_at_05              0.041667
+gt_coverage            0.410773
+box_precision          0.486102
+pointing_accuracy      0.291667
+
+Evaluating transistor: 80 images
+category             transistor
+n_images                     80
+n_anomaly                    32
+pixel_auroc            0.962044
+pixel_ap                0.60655
+aupro_030              0.898793
+bbox_iou               0.204473
+iou_at_05                0.0625
+gt_coverage            0.419333
+box_precision          0.486637
+pointing_accuracy       0.65625
+
+Evaluating wood: 63 images
+category                 wood
+n_images                   63
+n_anomaly                  48
+pixel_auroc          0.939651
+pixel_ap             0.483838
+aupro_030            0.886828
+bbox_iou              0.17454
+iou_at_05            0.083333
+gt_coverage          0.193551
+box_precision        0.698136
+pointing_accuracy    0.791667
+
+Evaluating zipper: 121 images
+category               zipper
+n_images                  121
+n_anomaly                  95
+pixel_auroc           0.96181
+pixel_ap             0.341835
+aupro_030            0.884464
+bbox_iou             0.246647
+iou_at_05            0.073684
+gt_coverage          0.504206
+box_precision        0.445673
+pointing_accuracy    0.747368
+
+=== PER CATEGORY ===
+  category  n_images  n_anomaly  pixel_auroc  pixel_ap  aupro_030  bbox_iou  iou_at_05  gt_coverage  box_precision  pointing_accuracy
+     cable       120         74       0.9820    0.6692     0.9183    0.3828     0.1892       0.5323         0.6922             0.7973
+   capsule       105         87       0.9800    0.4068     0.8891    0.1262     0.0345       0.5165         0.1792             0.4138
+      grid        63         46       0.9406    0.2028     0.8172    0.0976     0.0000       0.1972         0.3496             0.2826
+   leather       100         74       0.9925    0.4420     0.9767    0.1807     0.0135       0.9290         0.2108             0.7432
+ metal_nut        92         74       0.9832    0.8598     0.9265    0.3074     0.2027       0.5320         0.7010             0.9189
+      pill       134        113       0.9766    0.7603     0.9207    0.2271     0.0885       0.6604         0.3519             0.6106
+     screw       128         95       0.9521    0.0803     0.8160    0.0486     0.0000       0.4527         0.0498             0.2105
+      tile        93         67       0.9570    0.5415     0.8773    0.2957     0.1343       0.3386         0.8778             0.8955
+toothbrush        34         24       0.9843    0.4936     0.8257    0.2340     0.0417       0.4108         0.4861             0.2917
+transistor        80         32       0.9620    0.6066     0.8988    0.2045     0.0625       0.4193         0.4866             0.6562
+      wood        63         48       0.9397    0.4838     0.8868    0.1745     0.0833       0.1936         0.6981             0.7917
+    zipper       121         95       0.9618    0.3418     0.8845    0.2466     0.0737       0.5042         0.4457             0.7474
+
+=== MACRO SUMMARY ===
+           metric  macro_mean  category_std
+      pixel_auroc      0.9677        0.0179
+         pixel_ap      0.4907        0.2215
+        aupro_030      0.8865        0.0483
+         bbox_iou      0.2105        0.0938
+        iou_at_05      0.0770        0.0681
+      gt_coverage      0.4739        0.1982
+    box_precision      0.4607        0.2483
+pointing_accuracy      0.6133        0.2505
+
+Saved localization results.

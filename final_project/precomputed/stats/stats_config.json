@@ -1,0 +1,7 @@
+{
+  "seed": 2027,
+  "bootstrap": 2000,
+  "localization": "category-stratified paired resampling, macro category weighting, fixed fitted models; descriptive post-holdout",
+  "category_ci": "Wilson pointwise",
+  "vlm_holm": "requires exact archived comparison family; not computed automatically"
+}

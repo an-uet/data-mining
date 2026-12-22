@@ -1,0 +1,46 @@
+Images: 1133
+Categories: 12
+
+=== CLASS DISTRIBUTION ===
+y           Normal  Anomaly
+category                   
+cable           46       74
+capsule         18       87
+grid            17       46
+leather         26       74
+metal_nut       18       74
+pill            21      113
+screw           33       95
+tile            26       67
+toothbrush      10       24
+transistor      48       32
+wood            15       48
+zipper          26       95
+
+=== FEATURE RANKING ===
+           feature  signed_auroc  separability direction  mutual_information  normal_median  anomaly_median
+              area      0.929798      0.929798  positive            0.290195       0.010204        0.081633
+               std      0.857394      0.857394  positive            0.180230       0.035195        0.051113
+    local_distance      0.804020      0.804020  positive            0.127932       0.049129        0.110069
+           entropy      0.207042      0.792958  negative            0.141755       0.998218        0.996496
+        visual_max      0.790180      0.790180  positive            0.140377       0.371288        0.463906
+              top5      0.779161      0.779161  positive            0.163078       0.314745        0.382676
+           nearest      0.760892      0.760892  positive            0.130003       0.016240        0.032172
+              topk      0.748742      0.748742  positive            0.106843       0.020077        0.036309
+           largest      0.726525      0.726525  positive            0.185432       0.500000        0.795455
+               p95      0.723061      0.723061  positive            0.122913       0.290786        0.332892
+        components      0.637836      0.637836  positive            0.053073       4.000000        5.000000
+    semantic_score      0.631464      0.631464  positive            0.058781       0.493756        0.505401
+            margin      0.631464      0.631464  positive            0.058781      -0.002498        0.002160
+anomaly_similarity      0.612144      0.612144  positive            0.042784       0.287288        0.301855
+              mean      0.583340      0.583340  positive            0.102453       0.229822        0.235529
+ normal_similarity      0.578011      0.578011  positive            0.013210       0.284054        0.299016
+           roi_gap      0.571321      0.571321  positive            0.006693      -0.003044        0.008532
+local_global_ratio      0.550763      0.550763  positive            0.004327       2.714617        3.038814
+   prompt_variance      0.535325      0.535325  positive            0.009243       0.000146        0.000157
+      disagreement      0.531490      0.531490  positive            0.033215       0.034174        0.037201
+
+PCA explained variance:
+[0.39214352 0.15388774]
+
+Saved: artifacts/main/eda_final

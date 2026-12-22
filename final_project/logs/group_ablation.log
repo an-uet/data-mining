@@ -1,0 +1,42 @@
+Development samples: 1133
+Categories: 12
+Excluded pilot: ['bottle', 'carpet', 'hazelnut']
+{'feature_set': 'C_full', 'classifier': 'LR', 'dimension': 20, 'cv_ap_mean': 0.9849420249906793, 'cv_ap_std': 0.003308579099766723, 'cv_auc_mean': 0.9608523839683946, 'cv_auc_std': 0.007256281500547172}
+{'feature_set': 'C_full', 'classifier': 'RF', 'dimension': 20, 'cv_ap_mean': 0.9846918865010199, 'cv_ap_std': 0.0029752239660605106, 'cv_auc_mean': 0.9604599541173462, 'cv_auc_std': 0.0060886571810954224}
+{'feature_set': 'C_full', 'classifier': 'XGB', 'dimension': 20, 'cv_ap_mean': 0.9888883015470917, 'cv_ap_std': 0.0033905042966013636, 'cv_auc_mean': 0.9706200035681689, 'cv_auc_std': 0.009359859445755065}
+{'feature_set': 'C_without_spatial', 'classifier': 'LR', 'dimension': 12, 'cv_ap_mean': 0.9636249932543963, 'cv_ap_std': 0.0032890491461124356, 'cv_auc_mean': 0.9049351267437273, 'cv_auc_std': 0.0087644930413645}
+{'feature_set': 'C_without_spatial', 'classifier': 'RF', 'dimension': 12, 'cv_ap_mean': 0.9649731056333334, 'cv_ap_std': 0.004996899808366232, 'cv_auc_mean': 0.9099964406431889, 'cv_auc_std': 0.012332325948377973}
+{'feature_set': 'C_without_spatial', 'classifier': 'XGB', 'dimension': 12, 'cv_ap_mean': 0.9748113892657179, 'cv_ap_std': 0.004116438562586871, 'cv_auc_mean': 0.9330803963303582, 'cv_auc_std': 0.009441426289453296}
+{'feature_set': 'C_without_reference', 'classifier': 'LR', 'dimension': 16, 'cv_ap_mean': 0.9798149761700584, 'cv_ap_std': 0.0048582985165182314, 'cv_auc_mean': 0.9486904656999442, 'cv_auc_std': 0.01127912166820473}
+{'feature_set': 'C_without_reference', 'classifier': 'RF', 'dimension': 16, 'cv_ap_mean': 0.9846901010194069, 'cv_ap_std': 0.002880427895786273, 'cv_auc_mean': 0.9595481822112033, 'cv_auc_std': 0.00675866260070227}
+{'feature_set': 'C_without_reference', 'classifier': 'XGB', 'dimension': 16, 'cv_ap_mean': 0.986643245121615, 'cv_ap_std': 0.003626936765702134, 'cv_auc_mean': 0.9649020518340305, 'cv_auc_std': 0.010103226726543487}
+{'feature_set': 'C_without_semantic', 'classifier': 'LR', 'dimension': 17, 'cv_ap_mean': 0.9835743940793955, 'cv_ap_std': 0.0032375705720268625, 'cv_auc_mean': 0.9578739284705826, 'cv_auc_std': 0.007034448389041794}
+{'feature_set': 'C_without_semantic', 'classifier': 'RF', 'dimension': 17, 'cv_ap_mean': 0.9840203909947564, 'cv_ap_std': 0.0027906140611413865, 'cv_auc_mean': 0.9587087991253597, 'cv_auc_std': 0.005446190266311678}
+{'feature_set': 'C_without_semantic', 'classifier': 'XGB', 'dimension': 17, 'cv_ap_mean': 0.9874083390830638, 'cv_ap_std': 0.004518767481634204, 'cv_auc_mean': 0.9673162517347702, 'cv_auc_std': 0.012198710804305967}
+{'feature_set': 'C_without_disagreement', 'classifier': 'LR', 'dimension': 19, 'cv_ap_mean': 0.9833064722144048, 'cv_ap_std': 0.0033748062185896452, 'cv_auc_mean': 0.95610199478479, 'cv_auc_std': 0.008879432419065886}
+{'feature_set': 'C_without_disagreement', 'classifier': 'RF', 'dimension': 19, 'cv_ap_mean': 0.9851420714516428, 'cv_ap_std': 0.0031385033800915237, 'cv_auc_mean': 0.9614601981363077, 'cv_auc_std': 0.006797537400757714}
+{'feature_set': 'C_without_disagreement', 'classifier': 'XGB', 'dimension': 19, 'cv_ap_mean': 0.9881583451595144, 'cv_ap_std': 0.0025872089090717876, 'cv_auc_mean': 0.96908250347647, 'cv_auc_std': 0.0075735578062853335}
+{'feature_set': 'C_without_area', 'classifier': 'LR', 'dimension': 19, 'cv_ap_mean': 0.9810548601736405, 'cv_ap_std': 0.005893065833882002, 'cv_auc_mean': 0.9514353957680189, 'cv_auc_std': 0.01131572154763093}
+{'feature_set': 'C_without_area', 'classifier': 'RF', 'dimension': 19, 'cv_ap_mean': 0.9797780990365419, 'cv_ap_std': 0.004080243488360387, 'cv_auc_mean': 0.9463593342511929, 'cv_auc_std': 0.009772556251668164}
+{'feature_set': 'C_without_area', 'classifier': 'XGB', 'dimension': 19, 'cv_ap_mean': 0.9853430193361208, 'cv_ap_std': 0.0037874572919432024, 'cv_auc_mean': 0.9617684042005685, 'cv_auc_std': 0.009095936008919234}
+
+=== FINAL DEVELOPMENT RESULTS ===
+           feature_set classifier  dimension  cv_ap_mean  cv_ap_std  cv_auc_mean  cv_auc_std
+                C_full        XGB         20    0.988888   0.003391     0.970620    0.009360
+C_without_disagreement        XGB         19    0.988158   0.002587     0.969083    0.007574
+    C_without_semantic        XGB         17    0.987408   0.004519     0.967316    0.012199
+   C_without_reference        XGB         16    0.986643   0.003627     0.964902    0.010103
+        C_without_area        XGB         19    0.985343   0.003787     0.961768    0.009096
+C_without_disagreement         RF         19    0.985142   0.003139     0.961460    0.006798
+                C_full         LR         20    0.984942   0.003309     0.960852    0.007256
+                C_full         RF         20    0.984692   0.002975     0.960460    0.006089
+   C_without_reference         RF         16    0.984690   0.002880     0.959548    0.006759
+    C_without_semantic         RF         17    0.984020   0.002791     0.958709    0.005446
+    C_without_semantic         LR         17    0.983574   0.003238     0.957874    0.007034
+C_without_disagreement         LR         19    0.983306   0.003375     0.956102    0.008879
+        C_without_area         LR         19    0.981055   0.005893     0.951435    0.011316
+   C_without_reference         LR         16    0.979815   0.004858     0.948690    0.011279
+        C_without_area         RF         19    0.979778   0.004080     0.946359    0.009773
+     C_without_spatial        XGB         12    0.974811   0.004116     0.933080    0.009441
+     C_without_spatial         RF         12    0.964973   0.004997     0.909996    0.012332
+     C_without_spatial         LR         12    0.963625   0.003289     0.904935    0.008764

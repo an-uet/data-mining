@@ -1,0 +1,98 @@
+AUDIT {
+  "status": "PASS",
+  "development_n": 1133,
+  "holdout_n": 282,
+  "development_counts": {
+    "1": 829,
+    "0": 304
+  },
+  "holdout_counts": {
+    "1": 207,
+    "0": 75
+  },
+  "duplicate_rows": 0,
+  "issues": [],
+  "scope": "12 categories; exact-byte hashes only; no holdout predictions evaluated"
+}
+
+SLICE ABLATION
+   category  B6_raw_XGB_AUROC  B7_MI_top8_AUROC  EVA_AD_AUROC  gain_vs_B6_raw_XGB_AUROC
+     cable          0.888954          0.989718      0.987368                  0.098414
+   capsule          0.745849          0.893359      0.913155                  0.167305
+      grid          0.809463          0.851662      0.904092                  0.094629
+   leather          1.000000          1.000000      1.000000                  0.000000
+ metal_nut          0.960961          0.978228      0.988739                  0.027778
+      pill          0.884534          0.881163      0.891277                  0.006743
+     screw          0.741308          0.864753      0.910367                  0.169059
+      tile          0.995982          1.000000      1.000000                  0.004018
+toothbrush          0.766667          0.954167      0.966667                  0.200000
+transistor          0.914062          0.992188      0.991536                  0.077474
+      wood          0.975000          0.976389      0.986111                  0.011111
+    zipper          0.852632          0.932389      0.967611                  0.114980
+SENSITIVITY 1 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.971726929718171, 'std_AP': 0.006827737755099486, 'mean_AUROC': 0.9415445216974897, 'std_AUROC': 0.009574626597934946}
+SENSITIVITY 2 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9714268829952164, 'std_AP': 0.006747484738642729, 'mean_AUROC': 0.9402155037356176, 'std_AUROC': 0.00888216347821767}
+SENSITIVITY 3 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9814172938994663, 'std_AP': 0.0028759311145935586, 'mean_AUROC': 0.9530816839939179, 'std_AUROC': 0.006843621530963225}
+SENSITIVITY 4 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9799447502856309, 'std_AP': 0.002980428424326056, 'mean_AUROC': 0.9498353732038499, 'std_AUROC': 0.006600966266727156}
+SENSITIVITY 5 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9848420366639485, 'std_AP': 0.0041952448489416035, 'mean_AUROC': 0.9612674163731209, 'std_AUROC': 0.010655851864350394}
+SENSITIVITY 6 /54 {'n_estimators': 50, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9838387358375273, 'std_AP': 0.0037000748876190575, 'mean_AUROC': 0.9591271777926693, 'std_AUROC': 0.008801806419781339}
+SENSITIVITY 7 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.982066178362617, 'std_AP': 0.0026175014170693504, 'mean_AUROC': 0.9549960963611458, 'std_AUROC': 0.006531922806502886}
+SENSITIVITY 8 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9791067629950158, 'std_AP': 0.005020164166796858, 'mean_AUROC': 0.9522169008763877, 'std_AUROC': 0.006858989051723445}
+SENSITIVITY 9 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9839055169665872, 'std_AP': 0.003257880459625176, 'mean_AUROC': 0.9588962323160221, 'std_AUROC': 0.008282185892258858}
+SENSITIVITY 10 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9828808748993406, 'std_AP': 0.002976490152311083, 'mean_AUROC': 0.9569784607055041, 'std_AUROC': 0.006818559452828259}
+SENSITIVITY 11 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9868985473091205, 'std_AP': 0.0042944143308911555, 'mean_AUROC': 0.9661037824384543, 'std_AUROC': 0.010738354071664733}
+SENSITIVITY 12 /54 {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9861417903057019, 'std_AP': 0.003346947743825439, 'mean_AUROC': 0.9647413242408117, 'std_AUROC': 0.008129327371099625}
+SENSITIVITY 13 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9832966008950683, 'std_AP': 0.0036792675447572466, 'mean_AUROC': 0.9578975047259103, 'std_AUROC': 0.00847868319003987}
+SENSITIVITY 14 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9785859365668147, 'std_AP': 0.006854887107320986, 'mean_AUROC': 0.9538934948213695, 'std_AUROC': 0.009012670170292763}
+SENSITIVITY 15 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9852101756233097, 'std_AP': 0.0028701916523530546, 'mean_AUROC': 0.9615819504903834, 'std_AUROC': 0.007996646167613565}
+SENSITIVITY 16 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9843453793607262, 'std_AP': 0.0028399580632255342, 'mean_AUROC': 0.9601523430989273, 'std_AUROC': 0.007095351427826373}
+SENSITIVITY 17 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9868734639387322, 'std_AP': 0.0031645790127167337, 'mean_AUROC': 0.9658762897344925, 'std_AUROC': 0.008841203252709541}
+SENSITIVITY 18 /54 {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.986592259463132, 'std_AP': 0.002921851091990748, 'mean_AUROC': 0.9657134857522529, 'std_AUROC': 0.007416695184002856}
+SENSITIVITY 19 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9822828075485368, 'std_AP': 0.0030334914950341345, 'mean_AUROC': 0.9553353797657292, 'std_AUROC': 0.007951239330804454}
+SENSITIVITY 20 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9814440386638756, 'std_AP': 0.003188680020319676, 'mean_AUROC': 0.9533235213732733, 'std_AUROC': 0.007452059316674543}
+SENSITIVITY 21 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9846641067161199, 'std_AP': 0.0040031367111499384, 'mean_AUROC': 0.9609450812577738, 'std_AUROC': 0.009980204299123331}
+SENSITIVITY 22 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9838612187484493, 'std_AP': 0.0033078901382439588, 'mean_AUROC': 0.9591022429941312, 'std_AUROC': 0.007989033257412879}
+SENSITIVITY 23 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9876308357389231, 'std_AP': 0.003648239849371792, 'mean_AUROC': 0.9677825981383137, 'std_AUROC': 0.0099301062385846}
+SENSITIVITY 24 /54 {'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9868253551415496, 'std_AP': 0.003846159612012661, 'mean_AUROC': 0.965904193997219, 'std_AUROC': 0.009520571777800219}
+SENSITIVITY 25 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9849477110277899, 'std_AP': 0.003481399694771778, 'mean_AUROC': 0.9614272053872407, 'std_AUROC': 0.009055640252442857}
+SENSITIVITY 26 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9837714520333541, 'std_AP': 0.002729499624220609, 'mean_AUROC': 0.9588443858055676, 'std_AUROC': 0.007096858746151577}
+SENSITIVITY 27 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9866897319217875, 'std_AP': 0.0043917811253411905, 'mean_AUROC': 0.9654570892437832, 'std_AUROC': 0.011312457391596031}
+SENSITIVITY 28 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.985793022369742, 'std_AP': 0.003568346322703649, 'mean_AUROC': 0.9636983151211845, 'std_AUROC': 0.008641176226480874}
+SENSITIVITY 29 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': True, 'mean_AP': 0.9888883015470917, 'std_AP': 0.0033905042966013636, 'mean_AUROC': 0.9706200035681689, 'std_AUROC': 0.009359859445755065}
+SENSITIVITY 30 /54 {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9882048403041989, 'std_AP': 0.002989722161851732, 'mean_AUROC': 0.9695119278455542, 'std_AUROC': 0.007968878551555644}
+SENSITIVITY 31 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9856194904034599, 'std_AP': 0.0034247357358505397, 'mean_AUROC': 0.9628595295705751, 'std_AUROC': 0.009158736561213087}
+SENSITIVITY 32 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9854828323065192, 'std_AP': 0.0030711463422950862, 'mean_AUROC': 0.9626909320325557, 'std_AUROC': 0.007445795727351301}
+SENSITIVITY 33 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9869835439063838, 'std_AP': 0.002863573834137393, 'mean_AUROC': 0.9658416319773341, 'std_AUROC': 0.008517200828316135}
+SENSITIVITY 34 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9869950591555187, 'std_AP': 0.0027104557312041654, 'mean_AUROC': 0.9661286755907053, 'std_AUROC': 0.007155065713596321}
+SENSITIVITY 35 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9879400744015685, 'std_AP': 0.002517199998334602, 'mean_AUROC': 0.9683793058154428, 'std_AUROC': 0.0076593948809686625}
+SENSITIVITY 36 /54 {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9885145616816979, 'std_AP': 0.002599208356541559, 'mean_AUROC': 0.9698408054576799, 'std_AUROC': 0.006900432254089112}
+SENSITIVITY 37 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9852450265734921, 'std_AP': 0.0043579300356209405, 'mean_AUROC': 0.9623537334449684, 'std_AUROC': 0.010926746450172463}
+SENSITIVITY 38 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9848389194189654, 'std_AP': 0.0033878872311193134, 'mean_AUROC': 0.961435331033558, 'std_AUROC': 0.008149813268651716}
+SENSITIVITY 39 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9877329411833478, 'std_AP': 0.003493483989346265, 'mean_AUROC': 0.968184442642432, 'std_AUROC': 0.008955386662581777}
+SENSITIVITY 40 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9866388798218532, 'std_AP': 0.003906211877907794, 'mean_AUROC': 0.9656185083575511, 'std_AUROC': 0.009362679858405214}
+SENSITIVITY 41 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9888908794077891, 'std_AP': 0.003394632890547236, 'mean_AUROC': 0.9708904835698426, 'std_AUROC': 0.009493806144139649}
+SENSITIVITY 42 /54 {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9887475302925861, 'std_AP': 0.00296838233972129, 'mean_AUROC': 0.9707798414237075, 'std_AUROC': 0.007697516572370703}
+SENSITIVITY 43 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9871194125489561, 'std_AP': 0.004187191869594469, 'mean_AUROC': 0.966483266107895, 'std_AUROC': 0.0109749611465906}
+SENSITIVITY 44 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9867230099757949, 'std_AP': 0.003465942948028935, 'mean_AUROC': 0.9657780439782376, 'std_AUROC': 0.008725684430508182}
+SENSITIVITY 45 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9888148856876319, 'std_AP': 0.0029474472190739827, 'mean_AUROC': 0.9703429849594952, 'std_AUROC': 0.008913535648942227}
+SENSITIVITY 46 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9881779541623293, 'std_AP': 0.0030789714304041726, 'mean_AUROC': 0.9692576390752624, 'std_AUROC': 0.008039890995870217}
+SENSITIVITY 47 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9892392786553097, 'std_AP': 0.003093097687129563, 'mean_AUROC': 0.971510053762295, 'std_AUROC': 0.009046140254834087}
+SENSITIVITY 48 /54 {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9886608470879796, 'std_AP': 0.0028539879907575425, 'mean_AUROC': 0.9705643595198197, 'std_AUROC': 0.008239740328147055}
+SENSITIVITY 49 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9873504941529179, 'std_AP': 0.0028744746971323884, 'mean_AUROC': 0.9670462999035039, 'std_AUROC': 0.008213268827494413}
+SENSITIVITY 50 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.03, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9874662842154276, 'std_AP': 0.002766886208607343, 'mean_AUROC': 0.9674210804158481, 'std_AUROC': 0.007179948724924849}
+SENSITIVITY 51 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.9880650560492054, 'std_AP': 0.002555188636575664, 'mean_AUROC': 0.9685816806483478, 'std_AUROC': 0.008178459786607062}
+SENSITIVITY 52 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.05, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9881531132199978, 'std_AP': 0.0028601642082114443, 'mean_AUROC': 0.9690606062071412, 'std_AUROC': 0.007559147345467804}
+SENSITIVITY 53 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 1, 'locked': False, 'mean_AP': 0.98793318909615, 'std_AP': 0.0023066939916183992, 'mean_AUROC': 0.968914409109255, 'std_AUROC': 0.007478864765577241}
+SENSITIVITY 54 /54 {'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.1, 'reg_lambda': 5, 'locked': False, 'mean_AP': 0.9888833553933509, 'std_AP': 0.002587295700654639, 'mean_AUROC': 0.9707197738882837, 'std_AUROC': 0.007088355468439559}
+
+TOP 5
+  n_estimators  max_depth  learning_rate  reg_lambda  locked  mean_AP   std_AP  mean_AUROC  std_AUROC
+          200          3           0.10           1   False 0.989239 0.003093    0.971510   0.009046
+          200          2           0.10           1   False 0.988891 0.003395    0.970890   0.009494
+          100          3           0.10           1    True 0.988888 0.003391    0.970620   0.009360
+          200          4           0.10           5   False 0.988883 0.002587    0.970720   0.007088
+          200          3           0.05           1   False 0.988815 0.002947    0.970343   0.008914
+
+LOCKED
+  n_estimators  max_depth  learning_rate  reg_lambda  locked  mean_AP   std_AP  mean_AUROC  std_AUROC
+          100          3            0.1           1    True 0.988888 0.003391     0.97062    0.00936
+Completed: artifacts/main/final_cpu_analysis

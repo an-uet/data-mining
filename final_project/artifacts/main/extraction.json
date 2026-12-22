@@ -1,0 +1,9 @@
+{
+  "stage": "extract",
+  "data": "datasets/mvtec_full",
+  "out": "artifacts/main",
+  "mode": "deep",
+  "device": "cuda",
+  "max_patches": 12000,
+  "search": 8
+}

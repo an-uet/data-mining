@@ -1,0 +1,13 @@
+id,category,truth,vlm_type,judgement,note,judge
+489,grid,bent,broken link,partly,right spot; bent wire called broken,"AI (Claude), not human-verified"
+497,grid,broken,Broken piece missing,correct,,"AI (Claude), not human-verified"
+685,leather,color,stain,correct,,"AI (Claude), not human-verified"
+719,leather,fold,foreign particle,wrong,"a fold, read as a particle","AI (Claude), not human-verified"
+831,metal_nut,color,red staining,correct,,"AI (Claude), not human-verified"
+1133,screw,manipulated_front,broken tip,partly,"type right, but the close-up showed only background","AI (Claude), not human-verified"
+1186,screw,scratch_neck,surface scratch,correct,,"AI (Claude), not human-verified"
+1362,toothbrush,defective,foreign object contamination,correct,,"AI (Claude), not human-verified"
+1374,toothbrush,defective,broken bristle,partly,object on the head; unclear whether it is a bristle,"AI (Claude), not human-verified"
+1407,transistor,cut_lead,broken lead,correct,,"AI (Claude), not human-verified"
+1487,transistor,misplaced,"sticker, bent leads",wrong,component is missing; answer is invented,"AI (Claude), not human-verified"
+1592,zipper,broken_teeth,fabric caught in zipper,wrong,"right spot, wrong type","AI (Claude), not human-verified"

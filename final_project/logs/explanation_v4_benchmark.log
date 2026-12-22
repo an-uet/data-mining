@@ -1,0 +1,726 @@
+Response diagnostics: content_length= 895 thinking_length= 0 done_reason= stop eval_count= 185
+(98, 'V4') ok 
+Response diagnostics: content_length= 1255 thinking_length= 0 done_reason= stop eval_count= 249
+(98, 'R0') ok 
+Response diagnostics: content_length= 1560 thinking_length= 0 done_reason= stop eval_count= 356
+(98, 'R1') ok 
+Response diagnostics: content_length= 1257 thinking_length= 0 done_reason= stop eval_count= 312
+(98, 'R2') ok 
+Response diagnostics: content_length= 1557 thinking_length= 0 done_reason= stop eval_count= 360
+(98, 'R3') ok 
+Response diagnostics: content_length= 918 thinking_length= 0 done_reason= stop eval_count= 184
+(132, 'V4') ok 
+Response diagnostics: content_length= 1186 thinking_length= 0 done_reason= stop eval_count= 234
+(132, 'R0') ok 
+Response diagnostics: content_length= 1466 thinking_length= 0 done_reason= stop eval_count= 342
+(132, 'R1') ok 
+Response diagnostics: content_length= 1170 thinking_length= 0 done_reason= stop eval_count= 291
+(132, 'R2') ok 
+Response diagnostics: content_length= 1564 thinking_length= 0 done_reason= stop eval_count= 360
+(132, 'R3') ok 
+Response diagnostics: content_length= 817 thinking_length= 0 done_reason= stop eval_count= 174
+(145, 'V4') ok 
+Response diagnostics: content_length= 900 thinking_length= 0 done_reason= stop eval_count= 181
+(145, 'R0') ok 
+Response diagnostics: content_length= 1166 thinking_length= 0 done_reason= stop eval_count= 291
+(145, 'R1') ok 
+Response diagnostics: content_length= 1641 thinking_length= 0 done_reason= stop eval_count= 390
+(145, 'R2') ok 
+Response diagnostics: content_length= 1373 thinking_length= 0 done_reason= stop eval_count= 368
+(145, 'R3') ok 
+Response diagnostics: content_length= 780 thinking_length= 0 done_reason= stop eval_count= 155
+(152, 'V4') ok 
+Response diagnostics: content_length= 811 thinking_length= 0 done_reason= stop eval_count= 167
+(152, 'R0') ok 
+Response diagnostics: content_length= 1131 thinking_length= 0 done_reason= stop eval_count= 286
+(152, 'R1') ok 
+Response diagnostics: content_length= 1186 thinking_length= 0 done_reason= stop eval_count= 291
+(152, 'R2') ok 
+Response diagnostics: content_length= 1113 thinking_length= 0 done_reason= stop eval_count= 281
+(152, 'R3') ok 
+Response diagnostics: content_length= 768 thinking_length= 0 done_reason= stop eval_count= 160
+(199, 'V4') ok 
+Response diagnostics: content_length= 774 thinking_length= 0 done_reason= stop eval_count= 165
+(199, 'R0') ok 
+Response diagnostics: content_length= 1255 thinking_length= 0 done_reason= stop eval_count= 296
+(199, 'R1') ok 
+Response diagnostics: content_length= 1263 thinking_length= 0 done_reason= stop eval_count= 305
+(199, 'R2') ok 
+Response diagnostics: content_length= 1109 thinking_length= 0 done_reason= stop eval_count= 286
+(199, 'R3') ok 
+Response diagnostics: content_length= 998 thinking_length= 0 done_reason= stop eval_count= 206
+(207, 'V4') ok 
+Response diagnostics: content_length= 1152 thinking_length= 0 done_reason= stop eval_count= 253
+(207, 'R0') ok 
+Response diagnostics: content_length= 1624 thinking_length= 0 done_reason= stop eval_count= 392
+(207, 'R1') ok 
+Response diagnostics: content_length= 1952 thinking_length= 0 done_reason= stop eval_count= 455
+(207, 'R2') ok 
+Response diagnostics: content_length= 1801 thinking_length= 0 done_reason= stop eval_count= 425
+(207, 'R3') ok 
+Response diagnostics: content_length= 943 thinking_length= 0 done_reason= stop eval_count= 217
+(253, 'V4') ok 
+Response diagnostics: content_length= 797 thinking_length= 0 done_reason= stop eval_count= 194
+(253, 'R0') ok 
+Response diagnostics: content_length= 1211 thinking_length= 0 done_reason= stop eval_count= 316
+(253, 'R1') ok 
+Response diagnostics: content_length= 1503 thinking_length= 0 done_reason= stop eval_count= 385
+(253, 'R2') ok 
+Response diagnostics: content_length= 1875 thinking_length= 0 done_reason= stop eval_count= 454
+(253, 'R3') ok 
+Response diagnostics: content_length= 836 thinking_length= 0 done_reason= stop eval_count= 191
+(260, 'V4') ok 
+Response diagnostics: content_length= 975 thinking_length= 0 done_reason= stop eval_count= 237
+(260, 'R0') ok 
+Response diagnostics: content_length= 1684 thinking_length= 0 done_reason= stop eval_count= 417
+(260, 'R1') ok 
+Response diagnostics: content_length= 2145 thinking_length= 0 done_reason= stop eval_count= 510
+(260, 'R2') ok 
+Response diagnostics: content_length= 2574 thinking_length= 0 done_reason= stop eval_count= 610
+(260, 'R3') ok 
+Response diagnostics: content_length= 1008 thinking_length= 0 done_reason= stop eval_count= 233
+(282, 'V4') ok 
+Response diagnostics: content_length= 773 thinking_length= 0 done_reason= stop eval_count= 178
+(282, 'R0') ok 
+Response diagnostics: content_length= 1336 thinking_length= 0 done_reason= stop eval_count= 351
+(282, 'R1') ok 
+Response diagnostics: content_length= 1423 thinking_length= 0 done_reason= stop eval_count= 364
+(282, 'R2') ok 
+Response diagnostics: content_length= 1213 thinking_length= 0 done_reason= stop eval_count= 304
+(282, 'R3') ok 
+Response diagnostics: content_length= 974 thinking_length= 0 done_reason= stop eval_count= 216
+(290, 'V4') ok 
+Response diagnostics: content_length= 1402 thinking_length= 0 done_reason= stop eval_count= 314
+(290, 'R0') ok 
+Response diagnostics: content_length= 1282 thinking_length= 0 done_reason= stop eval_count= 339
+(290, 'R1') ok 
+Response diagnostics: content_length= 1853 thinking_length= 0 done_reason= stop eval_count= 455
+(290, 'R2') ok 
+Response diagnostics: content_length= 1708 thinking_length= 0 done_reason= stop eval_count= 412
+(290, 'R3') ok 
+Response diagnostics: content_length= 904 thinking_length= 0 done_reason= stop eval_count= 218
+(300, 'V4') ok 
+Response diagnostics: content_length= 970 thinking_length= 0 done_reason= stop eval_count= 220
+(300, 'R0') ok 
+Response diagnostics: content_length= 1286 thinking_length= 0 done_reason= stop eval_count= 330
+(300, 'R1') ok 
+Response diagnostics: content_length= 1230 thinking_length= 0 done_reason= stop eval_count= 316
+(300, 'R2') ok 
+Response diagnostics: content_length= 1514 thinking_length= 0 done_reason= stop eval_count= 392
+(300, 'R3') ok 
+Response diagnostics: content_length= 930 thinking_length= 0 done_reason= stop eval_count= 203
+(355, 'V4') ok 
+Response diagnostics: content_length= 1251 thinking_length= 0 done_reason= stop eval_count= 265
+(355, 'R0') ok 
+Response diagnostics: content_length= 1634 thinking_length= 0 done_reason= stop eval_count= 394
+(355, 'R1') ok 
+Response diagnostics: content_length= 1376 thinking_length= 0 done_reason= stop eval_count= 356
+(355, 'R2') ok 
+Response diagnostics: content_length= 1984 thinking_length= 0 done_reason= stop eval_count= 468
+(355, 'R3') ok 
+Response diagnostics: content_length= 752 thinking_length= 0 done_reason= stop eval_count= 158
+(489, 'V4') ok 
+Response diagnostics: content_length= 668 thinking_length= 0 done_reason= stop eval_count= 143
+(489, 'R0') ok 
+Response diagnostics: content_length= 1003 thinking_length= 0 done_reason= stop eval_count= 254
+(489, 'R1') ok 
+Response diagnostics: content_length= 1029 thinking_length= 0 done_reason= stop eval_count= 257
+(489, 'R2') ok 
+Response diagnostics: content_length= 1287 thinking_length= 0 done_reason= stop eval_count= 349
+(489, 'R3') ok 
+Response diagnostics: content_length= 687 thinking_length= 0 done_reason= stop eval_count= 147
+(497, 'V4') ok 
+Response diagnostics: content_length= 883 thinking_length= 0 done_reason= stop eval_count= 189
+(497, 'R0') ok 
+Response diagnostics: content_length= 1201 thinking_length= 0 done_reason= stop eval_count= 306
+(497, 'R1') ok 
+Response diagnostics: content_length= 1152 thinking_length= 0 done_reason= stop eval_count= 296
+(497, 'R2') ok 
+Response diagnostics: content_length= 1204 thinking_length= 0 done_reason= stop eval_count= 297
+(497, 'R3') ok 
+Response diagnostics: content_length= 978 thinking_length= 0 done_reason= stop eval_count= 219
+(506, 'V4') ok 
+Response diagnostics: content_length= 741 thinking_length= 0 done_reason= stop eval_count= 157
+(506, 'R0') ok 
+Response diagnostics: content_length= 1463 thinking_length= 0 done_reason= stop eval_count= 341
+(506, 'R1') ok 
+Response diagnostics: content_length= 1696 thinking_length= 0 done_reason= stop eval_count= 384
+(506, 'R2') ok 
+Response diagnostics: content_length= 1250 thinking_length= 0 done_reason= stop eval_count= 305
+(506, 'R3') ok 
+Response diagnostics: content_length= 712 thinking_length= 0 done_reason= stop eval_count= 149
+(519, 'V4') ok 
+Response diagnostics: content_length= 793 thinking_length= 0 done_reason= stop eval_count= 187
+(519, 'R0') ok 
+Response diagnostics: content_length= 1120 thinking_length= 0 done_reason= stop eval_count= 275
+(519, 'R1') ok 
+Response diagnostics: content_length= 1186 thinking_length= 0 done_reason= stop eval_count= 303
+(519, 'R2') ok 
+Response diagnostics: content_length= 1168 thinking_length= 0 done_reason= stop eval_count= 283
+(519, 'R3') ok 
+Response diagnostics: content_length= 655 thinking_length= 0 done_reason= stop eval_count= 143
+(523, 'V4') ok 
+Response diagnostics: content_length= 737 thinking_length= 0 done_reason= stop eval_count= 168
+(523, 'R0') ok 
+Response diagnostics: content_length= 1485 thinking_length= 0 done_reason= stop eval_count= 349
+(523, 'R1') ok 
+Response diagnostics: content_length= 1320 thinking_length= 0 done_reason= stop eval_count= 310
+(523, 'R2') ok 
+Response diagnostics: content_length= 1696 thinking_length= 0 done_reason= stop eval_count= 407
+(523, 'R3') ok 
+Response diagnostics: content_length= 780 thinking_length= 0 done_reason= stop eval_count= 163
+(525, 'V4') ok 
+Response diagnostics: content_length= 696 thinking_length= 0 done_reason= stop eval_count= 163
+(525, 'R0') ok 
+Response diagnostics: content_length= 1050 thinking_length= 0 done_reason= stop eval_count= 268
+(525, 'R1') ok 
+Response diagnostics: content_length= 1090 thinking_length= 0 done_reason= stop eval_count= 274
+(525, 'R2') ok 
+Response diagnostics: content_length= 1075 thinking_length= 0 done_reason= stop eval_count= 276
+(525, 'R3') ok 
+Response diagnostics: content_length= 821 thinking_length= 0 done_reason= stop eval_count= 191
+(685, 'V4') ok 
+Response diagnostics: content_length= 748 thinking_length= 0 done_reason= stop eval_count= 166
+(685, 'R0') ok 
+Response diagnostics: content_length= 1120 thinking_length= 0 done_reason= stop eval_count= 302
+(685, 'R1') ok 
+Response diagnostics: content_length= 1361 thinking_length= 0 done_reason= stop eval_count= 340
+(685, 'R2') ok 
+Response diagnostics: content_length= 1031 thinking_length= 0 done_reason= stop eval_count= 278
+(685, 'R3') ok 
+Response diagnostics: content_length= 803 thinking_length= 0 done_reason= stop eval_count= 178
+(719, 'V4') ok 
+Response diagnostics: content_length= 781 thinking_length= 0 done_reason= stop eval_count= 170
+(719, 'R0') ok 
+Response diagnostics: content_length= 1375 thinking_length= 0 done_reason= stop eval_count= 345
+(719, 'R1') ok 
+Response diagnostics: content_length= 1190 thinking_length= 0 done_reason= stop eval_count= 300
+(719, 'R2') ok 
+Response diagnostics: content_length= 1198 thinking_length= 0 done_reason= stop eval_count= 309
+(719, 'R3') ok 
+Response diagnostics: content_length= 604 thinking_length= 0 done_reason= stop eval_count= 145
+(730, 'V4') ok 
+Response diagnostics: content_length= 1054 thinking_length= 0 done_reason= stop eval_count= 235
+(730, 'R0') ok 
+Response diagnostics: content_length= 1425 thinking_length= 0 done_reason= stop eval_count= 344
+(730, 'R1') ok 
+Response diagnostics: content_length= 1134 thinking_length= 0 done_reason= stop eval_count= 300
+(730, 'R2') ok 
+Response diagnostics: content_length= 1082 thinking_length= 0 done_reason= stop eval_count= 291
+(730, 'R3') ok 
+Response diagnostics: content_length= 666 thinking_length= 0 done_reason= stop eval_count= 138
+(752, 'V4') ok 
+Response diagnostics: content_length= 774 thinking_length= 0 done_reason= stop eval_count= 168
+(752, 'R0') ok 
+Response diagnostics: content_length= 1030 thinking_length= 0 done_reason= stop eval_count= 259
+(752, 'R1') ok 
+Response diagnostics: content_length= 1047 thinking_length= 0 done_reason= stop eval_count= 267
+(752, 'R2') ok 
+Response diagnostics: content_length= 1058 thinking_length= 0 done_reason= stop eval_count= 267
+(752, 'R3') ok 
+Response diagnostics: content_length= 742 thinking_length= 0 done_reason= stop eval_count= 152
+(755, 'V4') ok 
+Response diagnostics: content_length= 660 thinking_length= 0 done_reason= stop eval_count= 150
+(755, 'R0') ok 
+Response diagnostics: content_length= 1115 thinking_length= 0 done_reason= stop eval_count= 270
+(755, 'R1') ok 
+Response diagnostics: content_length= 1093 thinking_length= 0 done_reason= stop eval_count= 267
+(755, 'R2') ok 
+Response diagnostics: content_length= 1061 thinking_length= 0 done_reason= stop eval_count= 267
+(755, 'R3') ok 
+Response diagnostics: content_length= 687 thinking_length= 0 done_reason= stop eval_count= 143
+(763, 'V4') ok 
+Response diagnostics: content_length= 671 thinking_length= 0 done_reason= stop eval_count= 147
+(763, 'R0') ok 
+Response diagnostics: content_length= 1022 thinking_length= 0 done_reason= stop eval_count= 265
+(763, 'R1') ok 
+Response diagnostics: content_length= 1080 thinking_length= 0 done_reason= stop eval_count= 282
+(763, 'R2') ok 
+Response diagnostics: content_length= 1060 thinking_length= 0 done_reason= stop eval_count= 264
+(763, 'R3') ok 
+Response diagnostics: content_length= 1099 thinking_length= 0 done_reason= stop eval_count= 240
+(811, 'V4') ok 
+Response diagnostics: content_length= 1097 thinking_length= 0 done_reason= stop eval_count= 246
+(811, 'R0') ok 
+Response diagnostics: content_length= 1046 thinking_length= 0 done_reason= stop eval_count= 281
+(811, 'R1') ok 
+Response diagnostics: content_length= 1520 thinking_length= 0 done_reason= stop eval_count= 385
+(811, 'R2') ok 
+Response diagnostics: content_length= 1315 thinking_length= 0 done_reason= stop eval_count= 321
+(811, 'R3') ok 
+Response diagnostics: content_length= 1187 thinking_length= 0 done_reason= stop eval_count= 259
+(818, 'V4') ok 
+Response diagnostics: content_length= 1239 thinking_length= 0 done_reason= stop eval_count= 266
+(818, 'R0') ok 
+Response diagnostics: content_length= 1467 thinking_length= 0 done_reason= stop eval_count= 366
+(818, 'R1') ok 
+Response diagnostics: content_length= 1628 thinking_length= 0 done_reason= stop eval_count= 402
+(818, 'R2') ok 
+Response diagnostics: content_length= 1513 thinking_length= 0 done_reason= stop eval_count= 372
+(818, 'R3') ok 
+Response diagnostics: content_length= 835 thinking_length= 0 done_reason= stop eval_count= 187
+(831, 'V4') ok 
+Response diagnostics: content_length= 1135 thinking_length= 0 done_reason= stop eval_count= 242
+(831, 'R0') ok 
+Response diagnostics: content_length= 1211 thinking_length= 0 done_reason= stop eval_count= 319
+(831, 'R1') ok 
+Response diagnostics: content_length= 1203 thinking_length= 0 done_reason= stop eval_count= 316
+(831, 'R2') ok 
+Response diagnostics: content_length= 1114 thinking_length= 0 done_reason= stop eval_count= 290
+(831, 'R3') ok 
+Response diagnostics: content_length= 747 thinking_length= 0 done_reason= stop eval_count= 175
+(868, 'V4') ok 
+Response diagnostics: content_length= 836 thinking_length= 0 done_reason= stop eval_count= 186
+(868, 'R0') ok 
+Response diagnostics: content_length= 1606 thinking_length= 0 done_reason= stop eval_count= 382
+(868, 'R1') ok 
+Response diagnostics: content_length= 1362 thinking_length= 0 done_reason= stop eval_count= 342
+(868, 'R2') ok 
+Response diagnostics: content_length= 1419 thinking_length= 0 done_reason= stop eval_count= 386
+(868, 'R3') ok 
+Response diagnostics: content_length= 762 thinking_length= 0 done_reason= stop eval_count= 160
+(871, 'V4') ok 
+Response diagnostics: content_length= 768 thinking_length= 0 done_reason= stop eval_count= 164
+(871, 'R0') ok 
+Response diagnostics: content_length= 1359 thinking_length= 0 done_reason= stop eval_count= 347
+(871, 'R1') ok 
+Response diagnostics: content_length= 1248 thinking_length= 0 done_reason= stop eval_count= 339
+(871, 'R2') ok 
+Response diagnostics: content_length= 1195 thinking_length= 0 done_reason= stop eval_count= 314
+(871, 'R3') ok 
+Response diagnostics: content_length= 769 thinking_length= 0 done_reason= stop eval_count= 162
+(873, 'V4') ok 
+Response diagnostics: content_length= 768 thinking_length= 0 done_reason= stop eval_count= 183
+(873, 'R0') ok 
+Response diagnostics: content_length= 1342 thinking_length= 0 done_reason= stop eval_count= 354
+(873, 'R1') ok 
+Response diagnostics: content_length= 1209 thinking_length= 0 done_reason= stop eval_count= 305
+(873, 'R2') ok 
+Response diagnostics: content_length= 1130 thinking_length= 0 done_reason= stop eval_count= 287
+(873, 'R3') ok 
+Response diagnostics: content_length= 957 thinking_length= 0 done_reason= stop eval_count= 219
+(927, 'V4') ok 
+Response diagnostics: content_length= 1140 thinking_length= 0 done_reason= stop eval_count= 236
+(927, 'R0') ok 
+Response diagnostics: content_length= 1502 thinking_length= 0 done_reason= stop eval_count= 376
+(927, 'R1') ok 
+Response diagnostics: content_length= 1444 thinking_length= 0 done_reason= stop eval_count= 356
+(927, 'R2') ok 
+Response diagnostics: content_length= 1350 thinking_length= 0 done_reason= stop eval_count= 357
+(927, 'R3') ok 
+Response diagnostics: content_length= 810 thinking_length= 0 done_reason= stop eval_count= 179
+(1021, 'V4') ok 
+Response diagnostics: content_length= 848 thinking_length= 0 done_reason= stop eval_count= 194
+(1021, 'R0') ok 
+Response diagnostics: content_length= 1270 thinking_length= 0 done_reason= stop eval_count= 306
+(1021, 'R1') ok 
+Response diagnostics: content_length= 1213 thinking_length= 0 done_reason= stop eval_count= 304
+(1021, 'R2') ok 
+Response diagnostics: content_length= 1333 thinking_length= 0 done_reason= stop eval_count= 333
+(1021, 'R3') ok 
+Response diagnostics: content_length= 997 thinking_length= 0 done_reason= stop eval_count= 224
+(1024, 'V4') ok 
+Response diagnostics: content_length= 1130 thinking_length= 0 done_reason= stop eval_count= 246
+(1024, 'R0') ok 
+Response diagnostics: content_length= 1187 thinking_length= 0 done_reason= stop eval_count= 313
+(1024, 'R1') ok 
+Response diagnostics: content_length= 1186 thinking_length= 0 done_reason= stop eval_count= 310
+(1024, 'R2') ok 
+Response diagnostics: content_length= 1791 thinking_length= 0 done_reason= stop eval_count= 431
+(1024, 'R3') ok 
+Response diagnostics: content_length= 861 thinking_length= 0 done_reason= stop eval_count= 194
+(1035, 'V4') ok 
+Response diagnostics: content_length= 728 thinking_length= 0 done_reason= stop eval_count= 160
+(1035, 'R0') ok 
+Response diagnostics: content_length= 1155 thinking_length= 0 done_reason= stop eval_count= 304
+(1035, 'R1') ok 
+Response diagnostics: content_length= 1274 thinking_length= 0 done_reason= stop eval_count= 318
+(1035, 'R2') ok 
+Response diagnostics: content_length= 1208 thinking_length= 0 done_reason= stop eval_count= 313
+(1035, 'R3') ok 
+Response diagnostics: content_length= 940 thinking_length= 0 done_reason= stop eval_count= 204
+(1058, 'V4') ok 
+Response diagnostics: content_length= 1041 thinking_length= 0 done_reason= stop eval_count= 226
+(1058, 'R0') ok 
+Response diagnostics: content_length= 1531 thinking_length= 0 done_reason= stop eval_count= 362
+(1058, 'R1') ok 
+Response diagnostics: content_length= 1455 thinking_length= 0 done_reason= stop eval_count= 361
+(1058, 'R2') ok 
+Response diagnostics: content_length= 1890 thinking_length= 0 done_reason= stop eval_count= 421
+(1058, 'R3') ok 
+Response diagnostics: content_length= 857 thinking_length= 0 done_reason= stop eval_count= 201
+(1067, 'V4') ok 
+Response diagnostics: content_length= 1019 thinking_length= 0 done_reason= stop eval_count= 228
+(1067, 'R0') ok 
+Response diagnostics: content_length= 1539 thinking_length= 0 done_reason= stop eval_count= 407
+(1067, 'R1') ok 
+Response diagnostics: content_length= 1522 thinking_length= 0 done_reason= stop eval_count= 382
+(1067, 'R2') ok 
+Response diagnostics: content_length= 1595 thinking_length= 0 done_reason= stop eval_count= 374
+(1067, 'R3') ok 
+Response diagnostics: content_length= 717 thinking_length= 0 done_reason= stop eval_count= 172
+(1091, 'V4') ok 
+Response diagnostics: content_length= 979 thinking_length= 0 done_reason= stop eval_count= 219
+(1091, 'R0') ok 
+Response diagnostics: content_length= 1571 thinking_length= 0 done_reason= stop eval_count= 381
+(1091, 'R1') ok 
+Response diagnostics: content_length= 1669 thinking_length= 0 done_reason= stop eval_count= 398
+(1091, 'R2') ok 
+Response diagnostics: content_length= 1789 thinking_length= 0 done_reason= stop eval_count= 428
+(1091, 'R3') ok 
+Response diagnostics: content_length= 771 thinking_length= 0 done_reason= stop eval_count= 179
+(1099, 'V4') ok 
+Response diagnostics: content_length= 1154 thinking_length= 0 done_reason= stop eval_count= 235
+(1099, 'R0') ok 
+Response diagnostics: content_length= 1528 thinking_length= 0 done_reason= stop eval_count= 364
+(1099, 'R1') ok 
+Response diagnostics: content_length= 1715 thinking_length= 0 done_reason= stop eval_count= 401
+(1099, 'R2') ok 
+Response diagnostics: content_length= 1521 thinking_length= 0 done_reason= stop eval_count= 377
+(1099, 'R3') ok 
+Response diagnostics: content_length= 714 thinking_length= 0 done_reason= stop eval_count= 172
+(1107, 'V4') ok 
+Response diagnostics: content_length= 715 thinking_length= 0 done_reason= stop eval_count= 172
+(1107, 'R0') ok 
+Response diagnostics: content_length= 1030 thinking_length= 0 done_reason= stop eval_count= 280
+(1107, 'R1') ok 
+Response diagnostics: content_length= 1002 thinking_length= 0 done_reason= stop eval_count= 271
+(1107, 'R2') ok 
+Response diagnostics: content_length= 1416 thinking_length= 0 done_reason= stop eval_count= 382
+(1107, 'R3') ok 
+Response diagnostics: content_length= 1548 thinking_length= 0 done_reason= stop eval_count= 328
+(1133, 'V4') ok 
+Response diagnostics: content_length= 1066 thinking_length= 0 done_reason= stop eval_count= 232
+(1133, 'R0') ok 
+Response diagnostics: content_length= 1577 thinking_length= 0 done_reason= stop eval_count= 395
+(1133, 'R1') ok 
+Response diagnostics: content_length= 1207 thinking_length= 0 done_reason= stop eval_count= 306
+(1133, 'R2') ok 
+Response diagnostics: content_length= 1226 thinking_length= 0 done_reason= stop eval_count= 312
+(1133, 'R3') ok 
+Response diagnostics: content_length= 1248 thinking_length= 0 done_reason= stop eval_count= 259
+(1135, 'V4') ok 
+Response diagnostics: content_length= 1284 thinking_length= 0 done_reason= stop eval_count= 276
+(1135, 'R0') ok 
+Response diagnostics: content_length= 1617 thinking_length= 0 done_reason= stop eval_count= 383
+(1135, 'R1') ok 
+Response diagnostics: content_length= 1803 thinking_length= 0 done_reason= stop eval_count= 434
+(1135, 'R2') ok 
+Response diagnostics: content_length= 1680 thinking_length= 0 done_reason= stop eval_count= 391
+(1135, 'R3') ok 
+Response diagnostics: content_length= 799 thinking_length= 0 done_reason= stop eval_count= 177
+(1186, 'V4') ok 
+Response diagnostics: content_length= 803 thinking_length= 0 done_reason= stop eval_count= 187
+(1186, 'R0') ok 
+Response diagnostics: content_length= 1280 thinking_length= 0 done_reason= stop eval_count= 330
+(1186, 'R1') ok 
+Response diagnostics: content_length= 1242 thinking_length= 0 done_reason= stop eval_count= 313
+(1186, 'R2') ok 
+Response diagnostics: content_length= 1231 thinking_length= 0 done_reason= stop eval_count= 323
+(1186, 'R3') ok 
+Response diagnostics: content_length= 705 thinking_length= 0 done_reason= stop eval_count= 154
+(1252, 'V4') ok 
+Response diagnostics: content_length= 764 thinking_length= 0 done_reason= stop eval_count= 177
+(1252, 'R0') ok 
+Response diagnostics: content_length= 1091 thinking_length= 0 done_reason= stop eval_count= 298
+(1252, 'R1') ok 
+Response diagnostics: content_length= 1175 thinking_length= 0 done_reason= stop eval_count= 305
+(1252, 'R2') ok 
+Response diagnostics: content_length= 1154 thinking_length= 0 done_reason= stop eval_count= 306
+(1252, 'R3') ok 
+Response diagnostics: content_length= 1129 thinking_length= 0 done_reason= stop eval_count= 249
+(1266, 'V4') ok 
+Response diagnostics: content_length= 767 thinking_length= 0 done_reason= stop eval_count= 173
+(1266, 'R0') ok 
+Response diagnostics: content_length= 1293 thinking_length= 0 done_reason= stop eval_count= 318
+(1266, 'R1') ok 
+Response diagnostics: content_length= 1153 thinking_length= 0 done_reason= stop eval_count= 300
+(1266, 'R2') ok 
+Response diagnostics: content_length= 1143 thinking_length= 0 done_reason= stop eval_count= 295
+(1266, 'R3') ok 
+Response diagnostics: content_length= 1035 thinking_length= 0 done_reason= stop eval_count= 233
+(1280, 'V4') ok 
+Response diagnostics: content_length= 1061 thinking_length= 0 done_reason= stop eval_count= 241
+(1280, 'R0') ok 
+Response diagnostics: content_length= 1102 thinking_length= 0 done_reason= stop eval_count= 295
+(1280, 'R1') ok 
+Response diagnostics: content_length= 1382 thinking_length= 0 done_reason= stop eval_count= 356
+(1280, 'R2') ok 
+Response diagnostics: content_length= 1030 thinking_length= 0 done_reason= stop eval_count= 283
+(1280, 'R3') ok 
+Response diagnostics: content_length= 808 thinking_length= 0 done_reason= stop eval_count= 174
+(1283, 'V4') ok 
+Response diagnostics: content_length= 843 thinking_length= 0 done_reason= stop eval_count= 182
+(1283, 'R0') ok 
+Response diagnostics: content_length= 1214 thinking_length= 0 done_reason= stop eval_count= 298
+(1283, 'R1') ok 
+Response diagnostics: content_length= 1594 thinking_length= 0 done_reason= stop eval_count= 444
+(1283, 'R2') ok 
+Response diagnostics: content_length= 1234 thinking_length= 0 done_reason= stop eval_count= 313
+(1283, 'R3') ok 
+Response diagnostics: content_length= 769 thinking_length= 0 done_reason= stop eval_count= 163
+(1291, 'V4') ok 
+Response diagnostics: content_length= 822 thinking_length= 0 done_reason= stop eval_count= 190
+(1291, 'R0') ok 
+Response diagnostics: content_length= 1204 thinking_length= 0 done_reason= stop eval_count= 288
+(1291, 'R1') ok 
+Response diagnostics: content_length= 1219 thinking_length= 0 done_reason= stop eval_count= 312
+(1291, 'R2') ok 
+Response diagnostics: content_length= 1189 thinking_length= 0 done_reason= stop eval_count= 293
+(1291, 'R3') ok 
+Response diagnostics: content_length= 1198 thinking_length= 0 done_reason= stop eval_count= 256
+(1313, 'V4') ok 
+Response diagnostics: content_length= 896 thinking_length= 0 done_reason= stop eval_count= 220
+(1313, 'R0') ok 
+Response diagnostics: content_length= 1264 thinking_length= 0 done_reason= stop eval_count= 325
+(1313, 'R1') ok 
+Response diagnostics: content_length= 1223 thinking_length= 0 done_reason= stop eval_count= 319
+(1313, 'R2') ok 
+Response diagnostics: content_length= 1226 thinking_length= 0 done_reason= stop eval_count= 319
+(1313, 'R3') ok 
+Response diagnostics: content_length= 877 thinking_length= 0 done_reason= stop eval_count= 192
+(1359, 'V4') ok 
+Response diagnostics: content_length= 827 thinking_length= 0 done_reason= stop eval_count= 184
+(1359, 'R0') ok 
+Response diagnostics: content_length= 1512 thinking_length= 0 done_reason= stop eval_count= 378
+(1359, 'R1') ok 
+Response diagnostics: content_length= 1433 thinking_length= 0 done_reason= stop eval_count= 357
+(1359, 'R2') ok 
+Response diagnostics: content_length= 1654 thinking_length= 0 done_reason= stop eval_count= 409
+(1359, 'R3') ok 
+Response diagnostics: content_length= 1278 thinking_length= 0 done_reason= stop eval_count= 272
+(1362, 'V4') ok 
+Response diagnostics: content_length= 1186 thinking_length= 0 done_reason= stop eval_count= 258
+(1362, 'R0') ok 
+Response diagnostics: content_length= 1079 thinking_length= 0 done_reason= stop eval_count= 289
+(1362, 'R1') ok 
+Response diagnostics: content_length= 1272 thinking_length= 0 done_reason= stop eval_count= 318
+(1362, 'R2') ok 
+Response diagnostics: content_length= 1153 thinking_length= 0 done_reason= stop eval_count= 294
+(1362, 'R3') ok 
+Response diagnostics: content_length= 1128 thinking_length= 0 done_reason= stop eval_count= 254
+(1374, 'V4') ok 
+Response diagnostics: content_length= 1302 thinking_length= 0 done_reason= stop eval_count= 270
+(1374, 'R0') ok 
+Response diagnostics: content_length= 1115 thinking_length= 0 done_reason= stop eval_count= 293
+(1374, 'R1') ok 
+Response diagnostics: content_length= 1121 thinking_length= 0 done_reason= stop eval_count= 292
+(1374, 'R2') ok 
+Response diagnostics: content_length= 1106 thinking_length= 0 done_reason= stop eval_count= 291
+(1374, 'R3') ok 
+Response diagnostics: content_length= 736 thinking_length= 0 done_reason= stop eval_count= 170
+(1385, 'V4') ok 
+Response diagnostics: content_length= 886 thinking_length= 0 done_reason= stop eval_count= 199
+(1385, 'R0') ok 
+Response diagnostics: content_length= 1302 thinking_length= 0 done_reason= stop eval_count= 336
+(1385, 'R1') ok 
+Response diagnostics: content_length= 1366 thinking_length= 0 done_reason= stop eval_count= 344
+(1385, 'R2') ok 
+Response diagnostics: content_length= 1265 thinking_length= 0 done_reason= stop eval_count= 317
+(1385, 'R3') ok 
+Response diagnostics: content_length= 629 thinking_length= 0 done_reason= stop eval_count= 131
+(1386, 'V4') ok 
+Response diagnostics: content_length= 954 thinking_length= 0 done_reason= stop eval_count= 207
+(1386, 'R0') ok 
+Response diagnostics: content_length= 1373 thinking_length= 0 done_reason= stop eval_count= 349
+(1386, 'R1') ok 
+Response diagnostics: content_length= 1915 thinking_length= 0 done_reason= stop eval_count= 442
+(1386, 'R2') ok 
+Response diagnostics: content_length= 2032 thinking_length= 0 done_reason= stop eval_count= 460
+(1386, 'R3') ok 
+Response diagnostics: content_length= 933 thinking_length= 0 done_reason= stop eval_count= 213
+(1389, 'V4') ok 
+Response diagnostics: content_length= 1134 thinking_length= 0 done_reason= stop eval_count= 245
+(1389, 'R0') ok 
+Response diagnostics: content_length= 1526 thinking_length= 0 done_reason= stop eval_count= 381
+(1389, 'R1') ok 
+Response diagnostics: content_length= 1450 thinking_length= 0 done_reason= stop eval_count= 350
+(1389, 'R2') ok 
+Response diagnostics: content_length= 1704 thinking_length= 0 done_reason= stop eval_count= 418
+(1389, 'R3') ok 
+Response diagnostics: content_length= 898 thinking_length= 0 done_reason= stop eval_count= 193
+(1407, 'V4') ok 
+Response diagnostics: content_length= 804 thinking_length= 0 done_reason= stop eval_count= 186
+(1407, 'R0') ok 
+Response diagnostics: content_length= 1564 thinking_length= 0 done_reason= stop eval_count= 380
+(1407, 'R1') ok 
+Response diagnostics: content_length= 1587 thinking_length= 0 done_reason= stop eval_count= 399
+(1407, 'R2') ok 
+Response diagnostics: content_length= 1264 thinking_length= 0 done_reason= stop eval_count= 323
+(1407, 'R3') ok 
+Response diagnostics: content_length= 865 thinking_length= 0 done_reason= stop eval_count= 208
+(1420, 'V4') ok 
+Response diagnostics: content_length= 1336 thinking_length= 0 done_reason= stop eval_count= 296
+(1420, 'R0') ok 
+Response diagnostics: content_length= 1267 thinking_length= 0 done_reason= stop eval_count= 329
+(1420, 'R1') ok 
+Response diagnostics: content_length= 1137 thinking_length= 0 done_reason= stop eval_count= 298
+(1420, 'R2') ok 
+Response diagnostics: content_length= 1576 thinking_length= 0 done_reason= stop eval_count= 397
+(1420, 'R3') ok 
+Response diagnostics: content_length= 915 thinking_length= 0 done_reason= stop eval_count= 192
+(1436, 'V4') ok 
+Response diagnostics: content_length= 903 thinking_length= 0 done_reason= stop eval_count= 201
+(1436, 'R0') ok 
+Response diagnostics: content_length= 1132 thinking_length= 0 done_reason= stop eval_count= 285
+(1436, 'R1') ok 
+Response diagnostics: content_length= 1510 thinking_length= 0 done_reason= stop eval_count= 397
+(1436, 'R2') ok 
+Response diagnostics: content_length= 1231 thinking_length= 0 done_reason= stop eval_count= 310
+(1436, 'R3') ok 
+Response diagnostics: content_length= 928 thinking_length= 0 done_reason= stop eval_count= 191
+(1453, 'V4') ok 
+Response diagnostics: content_length= 882 thinking_length= 0 done_reason= stop eval_count= 203
+(1453, 'R0') ok 
+Response diagnostics: content_length= 1637 thinking_length= 0 done_reason= stop eval_count= 381
+(1453, 'R1') ok 
+Response diagnostics: content_length= 1408 thinking_length= 0 done_reason= stop eval_count= 349
+(1453, 'R2') ok 
+Response diagnostics: content_length= 1919 thinking_length= 0 done_reason= stop eval_count= 445
+(1453, 'R3') ok 
+Response diagnostics: content_length= 807 thinking_length= 0 done_reason= stop eval_count= 180
+(1477, 'V4') ok 
+Response diagnostics: content_length= 1123 thinking_length= 0 done_reason= stop eval_count= 244
+(1477, 'R0') ok 
+Response diagnostics: content_length= 1459 thinking_length= 0 done_reason= stop eval_count= 358
+(1477, 'R1') ok 
+Response diagnostics: content_length= 1518 thinking_length= 0 done_reason= stop eval_count= 375
+(1477, 'R2') ok 
+Response diagnostics: content_length= 1448 thinking_length= 0 done_reason= stop eval_count= 343
+(1477, 'R3') ok 
+Response diagnostics: content_length= 867 thinking_length= 0 done_reason= stop eval_count= 184
+(1487, 'V4') ok 
+Response diagnostics: content_length= 949 thinking_length= 0 done_reason= stop eval_count= 201
+(1487, 'R0') ok 
+Response diagnostics: content_length= 1892 thinking_length= 0 done_reason= stop eval_count= 440
+(1487, 'R1') ok 
+Response diagnostics: content_length= 1529 thinking_length= 0 done_reason= stop eval_count= 364
+(1487, 'R2') ok 
+Response diagnostics: content_length= 1417 thinking_length= 0 done_reason= stop eval_count= 354
+(1487, 'R3') ok 
+Response diagnostics: content_length= 818 thinking_length= 0 done_reason= stop eval_count= 174
+(1517, 'V4') ok 
+Response diagnostics: content_length= 823 thinking_length= 0 done_reason= stop eval_count= 188
+(1517, 'R0') ok 
+Response diagnostics: content_length= 1287 thinking_length= 0 done_reason= stop eval_count= 317
+(1517, 'R1') ok 
+Response diagnostics: content_length= 1194 thinking_length= 0 done_reason= stop eval_count= 313
+(1517, 'R2') ok 
+Response diagnostics: content_length= 1233 thinking_length= 0 done_reason= stop eval_count= 309
+(1517, 'R3') ok 
+Response diagnostics: content_length= 1355 thinking_length= 0 done_reason= stop eval_count= 266
+(1519, 'V4') ok 
+Response diagnostics: content_length= 859 thinking_length= 0 done_reason= stop eval_count= 192
+(1519, 'R0') ok 
+Response diagnostics: content_length= 1047 thinking_length= 0 done_reason= stop eval_count= 284
+(1519, 'R1') ok 
+Response diagnostics: content_length= 1161 thinking_length= 0 done_reason= stop eval_count= 298
+(1519, 'R2') ok 
+Response diagnostics: content_length= 1171 thinking_length= 0 done_reason= stop eval_count= 296
+(1519, 'R3') ok 
+Response diagnostics: content_length= 872 thinking_length= 0 done_reason= stop eval_count= 186
+(1521, 'V4') ok 
+Response diagnostics: content_length= 946 thinking_length= 0 done_reason= stop eval_count= 200
+(1521, 'R0') ok 
+Response diagnostics: content_length= 1159 thinking_length= 0 done_reason= stop eval_count= 296
+(1521, 'R1') ok 
+Response diagnostics: content_length= 1154 thinking_length= 0 done_reason= stop eval_count= 294
+(1521, 'R2') ok 
+Response diagnostics: content_length= 1557 thinking_length= 0 done_reason= stop eval_count= 381
+(1521, 'R3') ok 
+Response diagnostics: content_length= 845 thinking_length= 0 done_reason= stop eval_count= 190
+(1533, 'V4') ok 
+Response diagnostics: content_length= 757 thinking_length= 0 done_reason= stop eval_count= 168
+(1533, 'R0') ok 
+Response diagnostics: content_length= 1457 thinking_length= 0 done_reason= stop eval_count= 357
+(1533, 'R1') ok 
+Response diagnostics: content_length= 1192 thinking_length= 0 done_reason= stop eval_count= 296
+(1533, 'R2') ok 
+Response diagnostics: content_length= 1133 thinking_length= 0 done_reason= stop eval_count= 294
+(1533, 'R3') ok 
+Response diagnostics: content_length= 806 thinking_length= 0 done_reason= stop eval_count= 187
+(1563, 'V4') ok 
+Response diagnostics: content_length= 829 thinking_length= 0 done_reason= stop eval_count= 185
+(1563, 'R0') ok 
+Response diagnostics: content_length= 1156 thinking_length= 0 done_reason= stop eval_count= 299
+(1563, 'R1') ok 
+Response diagnostics: content_length= 1171 thinking_length= 0 done_reason= stop eval_count= 303
+(1563, 'R2') ok 
+Response diagnostics: content_length= 1428 thinking_length= 0 done_reason= stop eval_count= 388
+(1563, 'R3') ok 
+Response diagnostics: content_length= 804 thinking_length= 0 done_reason= stop eval_count= 189
+(1565, 'V4') ok 
+Response diagnostics: content_length= 1016 thinking_length= 0 done_reason= stop eval_count= 222
+(1565, 'R0') ok 
+Response diagnostics: content_length= 1292 thinking_length= 0 done_reason= stop eval_count= 318
+(1565, 'R1') ok 
+Response diagnostics: content_length= 1155 thinking_length= 0 done_reason= stop eval_count= 311
+(1565, 'R2') ok 
+Response diagnostics: content_length= 1460 thinking_length= 0 done_reason= stop eval_count= 346
+(1565, 'R3') ok 
+Response diagnostics: content_length= 686 thinking_length= 0 done_reason= stop eval_count= 157
+(1592, 'V4') ok 
+Response diagnostics: content_length= 825 thinking_length= 0 done_reason= stop eval_count= 182
+(1592, 'R0') ok 
+Response diagnostics: content_length= 1255 thinking_length= 0 done_reason= stop eval_count= 315
+(1592, 'R1') ok 
+Response diagnostics: content_length= 1107 thinking_length= 0 done_reason= stop eval_count= 291
+(1592, 'R2') ok 
+Response diagnostics: content_length= 1207 thinking_length= 0 done_reason= stop eval_count= 301
+(1592, 'R3') ok 
+Response diagnostics: content_length= 680 thinking_length= 0 done_reason= stop eval_count= 146
+(1595, 'V4') ok 
+Response diagnostics: content_length= 776 thinking_length= 0 done_reason= stop eval_count= 163
+(1595, 'R0') ok 
+Response diagnostics: content_length= 1736 thinking_length= 0 done_reason= stop eval_count= 420
+(1595, 'R1') ok 
+Response diagnostics: content_length= 1382 thinking_length= 0 done_reason= stop eval_count= 329
+(1595, 'R2') ok 
+Response diagnostics: content_length= 1431 thinking_length= 0 done_reason= stop eval_count= 337
+(1595, 'R3') ok 
+Response diagnostics: content_length= 854 thinking_length= 0 done_reason= stop eval_count= 183
+(1650, 'V4') ok 
+Response diagnostics: content_length= 849 thinking_length= 0 done_reason= stop eval_count= 189
+(1650, 'R0') ok 
+Response diagnostics: content_length= 1173 thinking_length= 0 done_reason= stop eval_count= 294
+(1650, 'R1') ok 
+Response diagnostics: content_length= 1389 thinking_length= 0 done_reason= stop eval_count= 352
+(1650, 'R2') ok 
+Response diagnostics: content_length= 1148 thinking_length= 0 done_reason= stop eval_count= 300
+(1650, 'R3') ok 
+Response diagnostics: content_length= 763 thinking_length= 0 done_reason= stop eval_count= 161
+(1656, 'V4') ok 
+Response diagnostics: content_length= 780 thinking_length= 0 done_reason= stop eval_count= 178
+(1656, 'R0') ok 
+Response diagnostics: content_length= 1128 thinking_length= 0 done_reason= stop eval_count= 295
+(1656, 'R1') ok 
+Response diagnostics: content_length= 1399 thinking_length= 0 done_reason= stop eval_count= 346
+(1656, 'R2') ok 
+Response diagnostics: content_length= 1188 thinking_length= 0 done_reason= stop eval_count= 303
+(1656, 'R3') ok 
+Response diagnostics: content_length= 836 thinking_length= 0 done_reason= stop eval_count= 177
+(1661, 'V4') ok 
+Response diagnostics: content_length= 744 thinking_length= 0 done_reason= stop eval_count= 164
+(1661, 'R0') ok 
+Response diagnostics: content_length= 1259 thinking_length= 0 done_reason= stop eval_count= 319
+(1661, 'R1') ok 
+Response diagnostics: content_length= 1076 thinking_length= 0 done_reason= stop eval_count= 277
+(1661, 'R2') ok 
+Response diagnostics: content_length= 1111 thinking_length= 0 done_reason= stop eval_count= 292
+(1661, 'R3') ok 
+Response diagnostics: content_length= 736 thinking_length= 0 done_reason= stop eval_count= 168
+(1675, 'V4') ok 
+Response diagnostics: content_length= 790 thinking_length= 0 done_reason= stop eval_count= 184
+(1675, 'R0') ok 
+Response diagnostics: content_length= 1008 thinking_length= 0 done_reason= stop eval_count= 270
+(1675, 'R1') ok 
+Response diagnostics: content_length= 1149 thinking_length= 0 done_reason= stop eval_count= 298
+(1675, 'R2') ok 
+Response diagnostics: content_length= 1155 thinking_length= 0 done_reason= stop eval_count= 300
+(1675, 'R3') ok 
+arm  n  errors  visual_accuracy  visual_recall  visual_specificity  bbox_iou  uncertain_rate  top3_coverage  expected_coverage  citation_precision  sign_accuracy  value_accuracy  counter_coverage  verified  shap_mae_valid
+ R0 72       0         0.708333       0.416667            1.000000  0.230758        0.013889            NaN                NaN                 NaN            NaN             NaN               NaN       NaN             NaN
+ R1 72       0         0.875000       0.777778            0.972222  0.346297        0.013889       0.888889           0.888889                 1.0       0.912037        0.662037          0.375000  0.430556        0.277486
+ R2 72       0         0.847222       0.722222            0.972222  0.330898        0.000000       1.000000           1.000000                 1.0       0.875000        0.879630          0.513889  0.694444        0.134496
+ R3 72       0         0.805556       0.611111            1.000000  0.300492        0.000000       0.837963           1.000000                 1.0       0.898148        0.870370          1.000000  0.680556        0.121809
+ V4 72       0         0.694444       0.388889            1.000000  0.166687        0.055556            NaN                NaN                 NaN            NaN             NaN               NaN       NaN             NaN
