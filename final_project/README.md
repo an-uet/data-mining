@@ -1,4 +1,4 @@
-# EVA-AD: explainable industrial anomaly detection on MVTec AD
+# EVA-AD: Evidence-Grounded Visual-Semantic Feature Mining for Explainable Industrial Anomaly Detection
 
 Team G08, NYCU Data Mining final project.
 
