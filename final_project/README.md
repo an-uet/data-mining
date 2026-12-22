@@ -9,8 +9,6 @@ The project combines pretrained visual and semantic encoders (WideResNet50-2 and
 
 ## Demo
 
-## Demo
-
 [![EVA-AD demo video](demo/video/poster.jpg)](https://github.com/user-attachments/assets/4fefc3a9-b8c5-44c2-945d-85e59fa3f386)
 
 
